@@ -44,9 +44,9 @@ Darstellungen sind beschriftet, ohne eingebettete Fremdinhalte zu ersetzen.
 
 ## Abgrenzung zu den weiteren Etappen
 
-Alle Folgeseiten sind sichtbar gekennzeichnete Vorschauseiten mit kurzen echten
-Basisinformationen. Filter, Terminverwaltung, vollständige Werkseiten,
-Projekt-Credits, Rechtstexte und Anfragedialoge sind hier noch nicht umgesetzt.
+Galerie und fünf Werkseiten sind in Etappe 2 umgesetzt (siehe Ergänzung unten).
+Die anderen Folgeseiten sind weiterhin gekennzeichnete Vorschauseiten.
+Terminverwaltung, Projekt-Credits und Rechtstexte folgen in den nächsten Etappen.
 Die detaillierten bestätigten Inhalte bleiben im Werkverzeichnis unter `design/`
 erhalten und werden in den jeweiligen Etappen übertragen.
 
@@ -65,3 +65,30 @@ Weiter offen: passende Workshopfotos (Neon-Vogel ist ein Schulprojekt und kein
 Workshopbild), neuer Titel für Spacemania, Buchungsbedingungen, konkrete
 Hosting-/E-Mail-Dienstleister und Speicherfristen. HoloFan-Businessworkshop ist
 nur vorgemerkt, kein bestätigtes Hauptangebot.
+
+## Etappe 2: Galerie und Werkseiten umgesetzt
+
+Die fünf abgestimmten Arbeiten haben echte HTML-Werkseiten und eine gemeinsame
+Galerie. Alle Arbeiten / Malerei / Objekte & Installationen / Digitale Erweiterungen /
+Archiv sind direkt auswählbar. Entstehungsjahr ist sichtbar in beide Richtungen
+sortierbar; innerhalb eines Jahres wird nach Titel sortiert. Hybride Arbeiten sind
+in mehreren Kategorien auffindbar, aber nur einmal in der Gesamtansicht enthalten.
+Das Archiv enthält derzeit Stiller Beobachter (verkauft). Für Sehe dich erscheinen
+Verfügbar und 1.050 €. Andere Preise und unbestätigte Verfügbarkeiten fehlen bewusst.
+
+Die öffentlichen Daten liegen ausschließlich in website/data/artworks.json. Es gibt
+keinen automatischen Import der internen Werkordner. Die übrigen Werke des internen
+Verzeichnisses sind noch nicht Bestandteil der ausgewählten Website-Galerie.
+Fehlende digitale Ansichten sind als solche erklärt. Fotos bleiben unbeschnitten.
+
+Ein Klick auf Werk anfragen öffnet den werkbezogenen Dialog. Bei verkauften Werken
+heißt die Aktion Frage zum Werk. Der Dialog bereitet eine unverbindliche E-Mail vor;
+er versendet und speichert keine Daten. Native Dialogbedienung mit Escape und
+Fokusrückgabe; ohne Dialogunterstützung oder JavaScript direkter mailto-Link.
+
+Prüfung: 14 Seiten und 368 lokale Verweise erfolgreich; Navigationstests bestanden.
+Zusätzliche Tests prüfen Mehrfachkategorien, Archiv, beide Sortierrichtungen,
+Duplikatfreiheit, leere Auswahl, E-Mail-Sonderzeichen und Zeilenumbrüche sowie
+Preisfreigaben und fehlenden Browserspeicher. JavaScript-Syntax ebenfalls geprüft.
+Die Browser-Sichtprüfung bleibt aufgrund der bereits dokumentierten URL-Richtlinie
+offen. Kein Deployment, Commit oder Push. Nächster Umsetzungsschritt: Etappe 3.

@@ -3,6 +3,7 @@ from html import escape
 from pathlib import Path
 from shutil import copytree
 from string import Template
+from art_pages import load_works, gallery, detail
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "website"
@@ -36,7 +37,8 @@ PAGES = {
 def layout(filename: str, title: str, description: str, content: str) -> str:
     links = []
     for label, href in NAV:
-        current = ' aria-current="page"' if href == filename else ""
+        is_art = filename in {w['slug'] + '.html' for w in load_works(SOURCE)}
+        current = ' aria-current="page"' if href == filename else (' aria-current="location"' if is_art and href == 'kunst.html' else '')
         css = ' class="nav-contact"' if href == "kontakt.html" else ""
         links.append(f'<li{css}><a href="{href}"{current}>{escape(label)}</a></li>')
     template = Template((SOURCE / "templates/base.html").read_text(encoding="utf-8"))
@@ -55,6 +57,8 @@ def build() -> None:
         "Kunst von DI Susanne Meerwald-Stadler: Malerei, Objekte und digitale Räume. Ausgewählte Werke, Ausstellungen, Entwicklung und Workshops.", home,
     ), encoding="utf-8")
     for filename, (title, text, stage) in PAGES.items():
+        if stage == 2:
+            continue
         content = f'''<article class="draft-page">
           <p class="eyebrow">Vorschauseite</p><h1>{escape(title)}</h1>
           <p>{escape(text)}</p>
@@ -62,6 +66,11 @@ def build() -> None:
           <a class="text-link" href="index.html">Zur Startseite <span aria-hidden="true">↗</span></a>
         </article>'''
         (OUTPUT / filename).write_text(layout(filename, title, text, content), encoding="utf-8")
+    works = load_works(SOURCE)
+    (OUTPUT / 'kunst.html').write_text(layout('kunst.html', 'Kunst', 'Ausgewählte Malerei, Objekte, Installationen und digitale Erweiterungen von DI Susanne Meerwald-Stadler.', gallery(works)), encoding='utf-8')
+    for work in works:
+        filename = work['slug'] + '.html'
+        (OUTPUT / filename).write_text(layout(filename, work['title'], f'{work["title"]} · {work["year"]} · {work["medium"]}. Kunst von DI Susanne Meerwald-Stadler.', detail(work)), encoding='utf-8')
     contact = '''<article class="draft-page"><p class="eyebrow">Kontakt</p>
       <h1>Schreiben Sie mir.</h1>
       <p>Sie interessieren sich für ein Werk, planen eine Ausstellung oder möchten einen Workshop oder ein Projekt anfragen?</p>

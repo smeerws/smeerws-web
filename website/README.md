@@ -15,6 +15,9 @@ python scripts/build_site.py
 python scripts/check_site.py
 node --check website/assets/site.js
 node scripts/check_navigation.cjs
+node --check website/assets/gallery.js
+node --check website/assets/inquiry.js
+node scripts/check_art.cjs
 ```
 
 Die Ausgabe liegt in `dist/`. Diese Dateien sind generiert und werden nicht
@@ -37,10 +40,16 @@ Dann `http://127.0.0.1:8766/` öffnen. Stoppen mit `Strg+C`.
 - `../scripts/build_site.py`: Build, Seitenmetadaten und Vorschauseiten
 - `../scripts/check_site.py`: lokale Links, Sprungziele, Bilder und HTML-Grundstruktur
 
-Die übrigen Routen sind bewusst gekennzeichnete Vorschauseiten für die folgenden
-Etappen. Sie sind keine fertig umgesetzten Galerie-, Projekt- oder Rechtsseiten.
+Startseite, Galerie und fünf Werkseiten sind umgesetzt. Die übrigen Routen sind
+gekennzeichnete Vorschauseiten für die folgenden Etappen.
 Es wurden keine Inhalte der bisherigen Website überschrieben, keine Daten aus
-dem internen Werkverzeichnis veröffentlicht und keine Hosting-Einstellungen geändert.
+dem internen Werkverzeichnis ungeprüft veröffentlicht und keine Hosting-Einstellungen geändert.
+
+Die freigegebenen öffentlichen Werkdaten stehen in `data/artworks.json`; weitere
+Werke werden erst nach Auswahl und Prüfung ergänzt. Interne Preise werden nicht
+automatisch importiert. Ein fehlender Status ist keine Aussage zur Verfügbarkeit.
+Das Archiv enthält verkaufte oder transformierte Arbeiten. Ohne JavaScript bleiben
+Werklinks und direkte E-Mail-Anfragen nutzbar; Filter erscheinen bei Initialisierung.
 
 Die neue Ausgabe verwendet kein Tracking, keine externen Fonts, keine eingebetteten
 Inhalte, keine Cookies und keinen Browserspeicher. Die Analytics-Konfiguration
