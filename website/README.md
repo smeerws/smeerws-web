@@ -20,6 +20,7 @@ node --check website/assets/inquiry.js
 node scripts/check_art.cjs
 python scripts/check_events.py
 python scripts/check_workshops.py
+python scripts/check_info.py
 ```
 
 Die Ausgabe liegt in `dist/`. Diese Dateien sind generiert und werden nicht
@@ -42,8 +43,9 @@ Dann `http://127.0.0.1:8766/` öffnen. Stoppen mit `Strg+C`.
 - `../scripts/build_site.py`: Build, Seitenmetadaten und Vorschauseiten
 - `../scripts/check_site.py`: lokale Links, Sprungziele, Bilder und HTML-Grundstruktur
 
-Startseite, Galerie, fünf Werkseiten, Ausstellungen, Entwicklung und Workshops sind umgesetzt. Die übrigen Routen sind
-gekennzeichnete Vorschauseiten für die folgenden Etappen.
+Alle 14 Seiten sind lokal umgesetzt. Datenschutz bleibt ein gekennzeichneter
+Entwurf mit offenen Betriebsangaben. Die Veröffentlichungsvorbereitung steht in
+`VOR-VEROEFFENTLICHUNG.md`.
 Es wurden keine Inhalte der bisherigen Website überschrieben, keine Daten aus
 dem internen Werkverzeichnis ungeprüft veröffentlicht und keine Hosting-Einstellungen geändert.
 

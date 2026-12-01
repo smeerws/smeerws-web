@@ -248,3 +248,25 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px
  .workshop-paths { gap: 45px; }
  .workshop-entry-links { gap: 4px; flex-direction: column; align-items: flex-start; }
 }
+/* Personal, contact and legal pages */
+.about-intro { padding-bottom: 65px; }
+.about-intro h2 { margin-top: 0; }
+.about-method h2 { margin-bottom: 30px; }
+.about-method .feature-grid p { margin-top: 0; }
+.about-intro p, .section-rule .feature-grid p { margin-top: 25px; }
+.contact-row { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(35px, 6vw, 85px); border-top: 1px solid var(--line); padding-block: 40px 55px; }
+.contact-row > * { min-width: 0; }
+.contact-row h2 { font-size: clamp(28px, 2.8vw, 40px); overflow-wrap: anywhere; }
+.contact-row .inquiry-link { margin-top: 20px; }
+.legal-page { padding-block: 60px 85px; max-width: 1050px; }
+.legal-page h1 { margin-block: 20px 40px; font-size: clamp(38px, 6vw, 75px); overflow-wrap: anywhere; }
+.legal-page section { margin-top: 40px; }
+.legal-page h2 { font-size: clamp(25px, 3vw, 34px); line-height: 1.2; margin-bottom: 25px; overflow-wrap: anywhere; }
+.legal-page p { font-size: 17px; overflow-wrap: anywhere; }
+.legal-pending { border-left: 3px solid var(--ink); background: #f2f2f2; padding: 20px; font-size: 16px; margin-block: 25px; }
+.legal-date { color: var(--muted); margin-top: 45px; }
+@media (max-width: 760px) {
+ .contact-row { grid-template-columns: minmax(0, 1fr); gap: 25px; }
+ .legal-page { padding-block: 35px 55px; }
+ .about-intro { padding-bottom: 40px; }
+}

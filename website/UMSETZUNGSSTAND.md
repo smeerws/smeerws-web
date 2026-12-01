@@ -158,3 +158,26 @@ Termin und Preis, Gruppenanfragen, alle Anmeldewege, abgelaufene Termine,
 unsichere externe URLs und Wiener Datumsgrenzen. Browser-Sichtprüfung bleibt
 aufgrund der dokumentierten URL-Richtlinie offen. Lokal, ohne Deployment,
 Commit oder Push. Nächste Etappe: Über mich, Kontakt und Rechtstexte sowie Gesamtprüfung.
+
+## Etappe 5 – 1. Dezember 2026: Seiten umgesetzt, Betriebsangaben offen
+
+Über mich mit vorhandenem Porträt und abgestimmter Beschreibung als Künstlerin
+und Entwicklerin. Kontakt mit sechs direkten Anfragekontexten und Link zu den
+aktuellen Workshopterminen. Telefonnummer ausschließlich im Impressum, außerdem
+im rechtlichen Verantwortlichenabschnitt des Datenschutzes; Kontaktseite verweist
+auf telefonische Terminvereinbarung. Keine private Anschrift außerhalb Rechtstexten.
+
+Impressum mit bestätigten Unternehmensdaten, beiden Gewerben, GISA-Zahlen,
+Kammerzugehörigkeit, UID, Behörde, Rechtsvorschriften und Ausrichtung. Keine
+Geburtsdaten, WKO-Mitgliedsnummern, Zahlungsinformationen oder Dokumentabbilder.
+Datenschutztext beschreibt die lokale Umsetzung und markiert die noch fehlenden
+Hosting-/Server-, E-Mail- und Speicherangaben. Nutzerin bestätigt Serverbetrieb;
+Betreiber, Standort und tatsächliche Protokollierung noch offen. Rückfrage gestellt.
+Keine rechtliche Vollständigkeit des späteren Betriebs behauptet.
+
+Alle 14 Seiten sind jetzt echte HTML-Seiten ohne Etappen-Platzhalter. Lokaler
+Vorschauhinweis, noindex und robots-Sperre bleiben erhalten. Alle statischen
+Prüfungen bestanden: 414 lokale Verweise, Navigation, Kunstfilter, Anfragen,
+Ausstellungsrollen/Credits, Workshoptermine/Anmeldewege und rechtliche Seitendaten.
+Browser- und Zielserverprüfung bleiben offen. VOR-VEROEFFENTLICHUNG.md sammelt die
+konkreten restlichen Arbeiten. Kein Deployment, Commit oder Push ausgeführt.

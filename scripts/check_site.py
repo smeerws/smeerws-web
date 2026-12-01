@@ -53,7 +53,7 @@ def check():
             ref = urlsplit(url)
             if ref.scheme:
                 assert kind != "asset", f"Remote asset found in {name}: {url}"
-                assert ref.scheme in {"mailto", "https"}
+                assert ref.scheme in {"mailto", "https", "tel"}
                 continue
             target = (OUTPUT / unquote(ref.path)).resolve() if ref.path else OUTPUT / name
             assert target.is_relative_to(OUTPUT.resolve()), f"Reference leaves build: {url}"

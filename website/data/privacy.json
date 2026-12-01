@@ -1,0 +1,86 @@
+{
+  "title": "Datenschutzerklärung – Entwurf",
+  "sections": [
+    [
+      "Verantwortliche",
+      [
+        "DI Susanne Meerwald-Stadler, smeerws – Art & Development",
+        "Schießstandstraße 3a, 5061 Elsbethen, Österreich",
+        "E-Mail: hello@smeerws.at · Telefon: +43 676 7354716"
+      ]
+    ],
+    [
+      "Betrieb und Hosting der Website",
+      [
+        "Beim Abruf einer Website werden technisch notwendige Verbindungsdaten verarbeitet, damit Inhalte an Ihr Gerät ausgeliefert werden können. Dazu kann insbesondere Ihre IP-Adresse gehören. Grundlage für die technisch erforderliche Bereitstellung und Absicherung dieser Website ist Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse besteht an einem sicheren und funktionsfähigen Internetauftritt.",
+        "[VOR VERÖFFENTLICHUNG ERGÄNZEN: Hostinganbieter mit Name und Anschrift; gegebenenfalls CDN und weitere technische Empfänger; tatsächlich verarbeitete Daten und Serverprotokolle, Zwecke, Speicherfristen, Verarbeitungsorte und gegebenenfalls Drittlandübermittlungen samt Rechtsgrundlage und Garantien. Auftragsverarbeitung klären.]"
+      ]
+    ],
+    [
+      "Keine Reichweitenmessung und kein Tracking",
+      [
+        "Für diese Website sind keine Analyse-, Marketing- oder Trackingdienste vorgesehen. Es findet keine werbliche Profilbildung statt. Externe Schriftarten, Karten, Videos und Social-Media-Inhalte sollen nicht automatisch von fremden Servern geladen werden.",
+        "[TECHNISCH PRÜFEN: Vor Veröffentlichung alle Netzwerkaufrufe, Cookies und vergleichbare Browser-Speicherungen der fertigen Website kontrollieren. Die Beschreibung anschließend dem tatsächlichen Betrieb anpassen.]"
+      ]
+    ],
+    [
+      "Cookies und lokale Speicherung",
+      [
+        "Für die geplante Website sind keine zustimmungspflichtigen Cookies oder vergleichbare Speicherzugriffe vorgesehen.",
+        "[VOR VERÖFFENTLICHUNG FESTLEGEN: Werden überhaupt Cookies, Local Storage oder andere Speichertechniken eingesetzt? Falls ja, deren Zweck, Anbieter und Laufzeit konkret nennen und die Erforderlichkeit prüfen. Kein pauschales Versprechen einer cookie-freien Website ohne technische Prüfung.]"
+      ]
+    ],
+    [
+      "Kontakt und Anfragen per E-Mail",
+      [
+        "Wenn Sie mir schreiben, verarbeite ich Ihre E-Mail-Adresse, den Inhalt Ihrer Nachricht sowie weitere von Ihnen mitgeteilte Angaben, etwa Ihren Namen, zur Bearbeitung und Beantwortung Ihrer Anfrage.",
+        "Bei Anfragen zu einem Kauf, einer Gruppenbuchung oder einer Zusammenarbeit ist die Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO, soweit die Verarbeitung für vorvertragliche Maßnahmen auf Ihre Anfrage erforderlich ist. Sonstige Anfragen werden auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO beantwortet; mein berechtigtes Interesse ist die sachgerechte Bearbeitung der an mich gerichteten Kommunikation.",
+        "Kontaktlinks öffnen Ihr E-Mail-Programm. Für die geplante erste Website-Version ist kein serverseitiges Kontaktformular vorgesehen. Ihre Nachricht wird erst versandt, wenn Sie den Versand in Ihrem E-Mail-Programm auslösen.",
+        "Anfragen werden nur so lange aufbewahrt, wie sie für die Bearbeitung und gegebenenfalls die weitere Geschäftsbeziehung erforderlich sind. Soweit gesetzliche Aufbewahrungspflichten bestehen, erfolgt die weitere Speicherung auf Grundlage von Art. 6 Abs. 1 lit. c DSGVO. Für die Geltendmachung oder Abwehr von Ansprüchen können erforderliche Unterlagen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO weiter aufbewahrt werden.",
+        "[VOR VERÖFFENTLICHUNG ERGÄNZEN: E-Mail-Anbieter und weitere eingesetzte Dienstleister, Verarbeitungsorte und gegebenenfalls Drittlandübermittlungen; konkrete Löschpraxis für abgeschlossene Anfragen sowie einschlägige gesetzliche Fristen festlegen.]"
+      ]
+    ],
+    [
+      "Links zu externen Angeboten",
+      [
+        "Videos, AR-Anwendungen, Spiele und andere externe Inhalte werden lediglich verlinkt und nicht in diese Website eingebettet. Beim bloßen Aufruf dieser Website sollen dadurch keine Inhalte des verlinkten Anbieters nachgeladen werden. Erst wenn Sie einen externen Link öffnen, wird eine Verbindung zur Zielseite hergestellt. Dabei können insbesondere Ihre IP-Adresse und technische Verbindungsdaten an deren Anbieter übermittelt werden. Für die Verarbeitung auf der Zielseite gelten die dortigen Datenschutzhinweise.",
+        "[UMSETZUNG: Externe Links ohne zusätzliche Klickmessung, Vorabruf, externe Vorschaubilder oder automatische Einbettungen umsetzen; Referrer-Übertragung nach Möglichkeit unterbinden.]"
+      ]
+    ],
+    [
+      "Workshoptermine und Buchungen",
+      [
+        "Über die geplante erste Website-Version können Sie sich zu Workshops informieren und per E-Mail Interesse bekunden oder ein Gruppenangebot anfragen. Ein automatisiertes Buchungs- oder Zahlungssystem ist derzeit nicht vorgesehen.",
+        "[BEI ERWEITERUNG ANPASSEN: Vor einer Online-Anmeldung oder dem Einsatz eines Buchungs- oder Zahlungsdienstes dessen Datenverarbeitung ergänzen. Eine Interessenanfrage ist keine Newsletteranmeldung; für spätere Werbeaussendungen ist eine gesonderte Grundlage erforderlich.]"
+      ]
+    ],
+    [
+      "Ihre Rechte",
+      [
+        "Sie haben nach Maßgabe der gesetzlichen Voraussetzungen das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit. Soweit eine Verarbeitung auf Ihrer Einwilligung beruht, können Sie diese jederzeit mit Wirkung für die Zukunft widerrufen.",
+        "Soweit ich Daten auf Grundlage berechtigter Interessen gemäß Art. 6 Abs. 1 lit. f DSGVO verarbeite, können Sie aus Gründen, die sich aus Ihrer besonderen Situation ergeben, Widerspruch einlegen. Für Anliegen wenden Sie sich an hello@smeerws.at.",
+        "Die Bereitstellung Ihrer Angaben zur Kontaktaufnahme ist freiwillig. Ohne eine Rückkontaktmöglichkeit beziehungsweise die für Ihre Anfrage erforderlichen Angaben kann ich diese unter Umständen nicht beantworten. Eine automatisierte Entscheidungsfindung einschließlich Profiling ist für die Website nicht vorgesehen."
+      ]
+    ],
+    [
+      "Beschwerderecht",
+      [
+        "Wenn Sie der Ansicht sind, dass die Verarbeitung Ihrer Daten gegen Datenschutzrecht verstößt, können Sie sich bei einer zuständigen Aufsichtsbehörde beschweren. In Österreich ist dies die Österreichische Datenschutzbehörde: https://www.dsb.gv.at/."
+      ]
+    ],
+    [
+      "Stand und noch offene Angaben",
+      [
+        "Entwurfsstand: 30. November 2026. Dieser Text beschreibt die vereinbarte Planung. Die gekennzeichneten Hosting-, E-Mail- und Speicherangaben sowie die technische Prüfung müssen vor Veröffentlichung abgeschlossen werden."
+      ]
+    ]
+  ],
+  "status": "Nicht zur Veröffentlichung freigegeben",
+  "technical_decisions": {
+    "tracking": false,
+    "external_content": "Nur verlinken, nicht einbetten",
+    "contact": "E-Mail-Links; kein serverseitiges Formular",
+    "webfonts": "Lokal oder Systemschriften",
+    "online_booking": "Noch nicht implementiert"
+  }
+}
