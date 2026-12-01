@@ -1,0 +1,42 @@
+{
+  "mental-poster": {
+    "src": "assets/images/events/mental-poster.webp",
+    "width": 363,
+    "height": 512
+  },
+  "mental-installation": {
+    "src": "assets/images/events/mental-installation.webp",
+    "width": 832,
+    "height": 1400
+  },
+  "venice-room": {
+    "src": "assets/images/events/venice-room.webp",
+    "width": 1400,
+    "height": 1050
+  },
+  "culture-poster": {
+    "src": "assets/images/events/culture-poster.webp",
+    "width": 1050,
+    "height": 1400
+  },
+  "culture-work": {
+    "src": "assets/images/events/culture-work.webp",
+    "width": 1050,
+    "height": 1400
+  },
+  "culture-event": {
+    "src": "assets/images/events/culture-event.webp",
+    "width": 1400,
+    "height": 1050
+  },
+  "enya": {
+    "src": "assets/images/events/enya.webp",
+    "width": 114,
+    "height": 300
+  },
+  "stickerpass": {
+    "src": "assets/images/events/stickerpass.webp",
+    "width": 745,
+    "height": 880
+  }
+}

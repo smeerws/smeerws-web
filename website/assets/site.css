@@ -172,3 +172,47 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px
   .work-detail-grid { gap: 35px; }
   .work-information h1 { font-size: clamp(36px, 10vw, 58px); }
 }
+/* Exhibitions and development: rules separate entries, never a contribution within one. */
+.page-intro { padding-block: 60px; }
+.page-intro h1 { margin-block: 22px 30px; font-size: clamp(38px, 5.2vw, 75px); overflow-wrap: anywhere; }
+.page-intro > p:not(.eyebrow) { max-width: 950px; font-size: 22px; }
+.exhibition-feature, .project-feature { border-top: 1px solid var(--line); padding-block: 55px 70px; }
+.feature-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(35px, 6vw, 85px); align-items: start; }
+.feature-grid > * { min-width: 0; }
+.feature-grid h2 { margin-block: 22px 30px; font-size: clamp(32px, 3.5vw, 50px); overflow-wrap: anywhere; }
+.feature-grid h3 { font-size: 25px; line-height: 1.25; margin-top: 35px; }
+.feature-subtitle { font-size: 26px; line-height: 1.3; margin-bottom: 24px; }
+.feature-grid figure img { max-height: 650px; object-fit: contain; object-position: center top; }
+.feature-grid figcaption, .event-photos figcaption, .exhibition-row figcaption { color: var(--muted); font-size: 13px; margin-top: 14px; }
+.role-description { margin-top: 25px; }
+.stations { padding-left: 22px; }
+.stations li + li { margin-top: 12px; }
+.event-photos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 35px; margin-top: 45px; }
+.event-photos img { max-height: 520px; object-fit: contain; object-position: left top; }
+.past-exhibitions { border-top: 1px solid var(--line); padding-top: 55px; }
+.past-exhibitions > p { margin-block: 25px 45px; }
+.exhibition-row { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 45px; padding-block: 35px; border-bottom: 1px solid var(--line); }
+.exhibition-row:last-child { border-bottom: 0; }
+.exhibition-row > div:only-child { grid-column: 2; }
+.exhibition-row h3 { font-size: 30px; line-height: 1.2; margin-block: 15px 20px; overflow-wrap: anywhere; }
+.exhibition-row figure img { max-height: 300px; object-fit: contain; object-position: left top; }
+.game-credits { background: #f5f5f5; padding: clamp(22px, 3vw, 40px); margin-top: 40px; }
+.game-credits h3 { font-size: 28px; margin-top: 0; }
+.game-credits dl { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 25px 40px; }
+.game-credits dt { font-size: 13px; color: var(--muted); }
+.game-credits dd { margin: 5px 0 0; }
+.request-section { display: flex; justify-content: space-between; align-items: start; gap: 40px; }
+.request-section > div { min-width: 0; }
+.request-section h2 { font-size: clamp(30px, 3vw, 43px); }
+.request-section p { margin-top: 25px; max-width: 750px; }
+.request-section > a { white-space: nowrap; flex-shrink: 0; }
+@media (max-width: 760px) {
+ .page-intro { padding-block: 35px; }
+ .page-intro > p:not(.eyebrow) { font-size: 19px; }
+ .feature-grid, .event-photos, .game-credits dl, .exhibition-row { grid-template-columns: minmax(0, 1fr); }
+ .exhibition-feature, .project-feature { padding-block: 35px 50px; }
+ .exhibition-row { gap: 25px; }
+ .exhibition-row > div:only-child { grid-column: auto; }
+ .exhibition-row figure { max-width: 300px; }
+ .request-section { flex-direction: column; gap: 20px; }
+}

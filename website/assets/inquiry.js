@@ -11,6 +11,7 @@
   document.querySelectorAll('.inquiry-link').forEach(link => link.addEventListener('click', event => {
     event.preventDefault();
     trigger = link;
+    document.querySelector('#inquiry-heading').textContent = link.dataset.subject;
     dialog.showModal();
   }));
   dialog.addEventListener('close', () => { if (trigger) trigger.focus(); });

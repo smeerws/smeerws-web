@@ -1,0 +1,106 @@
+[
+  {
+    "year": "2026",
+    "title": "Erbe & Wandel",
+    "location": "Sudhaus, Bad Ischl / 25.7.–19.9.2026",
+    "role": "Organisation gemeinsam mit Inside-Salzkammergut",
+    "image": {
+      "src": "assets/images/events/exhibition-0.webp",
+      "width": 900,
+      "height": 1272
+    },
+    "caption": "Ausstellungsplakat"
+  },
+  {
+    "year": "2025",
+    "title": "Aufgeign",
+    "location": "Sudhaus, Bad Ischl / 11.10.–21.12.2025",
+    "role": "Organisation gemeinsam mit Inside-Salzkammergut",
+    "image": {
+      "src": "assets/images/events/exhibition-1.webp",
+      "width": 813,
+      "height": 1400
+    },
+    "caption": "Veranstaltungsmotiv"
+  },
+  {
+    "year": "2025",
+    "title": "Alles Baustelle",
+    "location": "Trinkhalle, Bad Ischl",
+    "role": "Organisation: DI Susanne Meerwald-Stadler",
+    "image": {
+      "src": "assets/images/events/exhibition-2.webp",
+      "width": 988,
+      "height": 1400
+    },
+    "caption": "Ausstellungsplakat"
+  },
+  {
+    "year": "2022–2025",
+    "title": "Dauerausstellung",
+    "location": "Bauamt, Seeham",
+    "role": "Einzelausstellung: DI Susanne Meerwald-Stadler",
+    "image": null,
+    "caption": null
+  },
+  {
+    "year": "2022–2024",
+    "title": "Dauerausstellung",
+    "location": "Grünbergalm, Gmunden",
+    "role": "Teilnahme als Mitglied von Inside-Salzkammergut",
+    "image": {
+      "src": "assets/images/events/exhibition-4.webp",
+      "width": 300,
+      "height": 282
+    },
+    "caption": "Veranstaltungsmotiv"
+  },
+  {
+    "year": "2021",
+    "title": "Kunstgenuss am Fluss",
+    "location": "Open-Air-Ausstellung, Bad Ischl",
+    "role": "Teilnahme als Mitglied von Inside-Salzkammergut",
+    "image": {
+      "src": "assets/images/events/exhibition-5.webp",
+      "width": 996,
+      "height": 620
+    },
+    "caption": "Ausstellungsfoto"
+  },
+  {
+    "year": "2020",
+    "title": "KuKeLe – Kunst kennenlernen",
+    "location": "Schaufenster-Galerie, Bad Ischl",
+    "role": "Teilnahme als Mitglied von Inside-Salzkammergut",
+    "image": {
+      "src": "assets/images/events/exhibition-6.webp",
+      "width": 910,
+      "height": 739
+    },
+    "caption": "Ausstellungsfoto"
+  },
+  {
+    "year": "2019",
+    "title": "Ohne Kaiser",
+    "location": "Bad Ischl",
+    "role": "Teilnahme als Mitglied von Inside-Salzkammergut",
+    "image": {
+      "src": "assets/images/events/exhibition-7.webp",
+      "width": 686,
+      "height": 960
+    },
+    "caption": "Ausstellungsfoto"
+  },
+  {
+    "year": "2019",
+    "title": "Liebesfreud und Liebesleid",
+    "location": "Deutschvilla, Strobl",
+    "role": "Einstiegsvideo zur Eröffnung mit Werken der Künstlerin und eigener VR-Interpretation",
+    "image": {
+      "src": "assets/images/events/exhibition-8.webp",
+      "width": 839,
+      "height": 550
+    },
+    "caption": "Ausstellungsfoto"
+  }
+]

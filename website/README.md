@@ -18,6 +18,7 @@ node scripts/check_navigation.cjs
 node --check website/assets/gallery.js
 node --check website/assets/inquiry.js
 node scripts/check_art.cjs
+python scripts/check_events.py
 ```
 
 Die Ausgabe liegt in `dist/`. Diese Dateien sind generiert und werden nicht
@@ -40,7 +41,7 @@ Dann `http://127.0.0.1:8766/` öffnen. Stoppen mit `Strg+C`.
 - `../scripts/build_site.py`: Build, Seitenmetadaten und Vorschauseiten
 - `../scripts/check_site.py`: lokale Links, Sprungziele, Bilder und HTML-Grundstruktur
 
-Startseite, Galerie und fünf Werkseiten sind umgesetzt. Die übrigen Routen sind
+Startseite, Galerie, fünf Werkseiten, Ausstellungen und Entwicklung sind umgesetzt. Die übrigen Routen sind
 gekennzeichnete Vorschauseiten für die folgenden Etappen.
 Es wurden keine Inhalte der bisherigen Website überschrieben, keine Daten aus
 dem internen Werkverzeichnis ungeprüft veröffentlicht und keine Hosting-Einstellungen geändert.

@@ -92,3 +92,32 @@ Duplikatfreiheit, leere Auswahl, E-Mail-Sonderzeichen und Zeilenumbrüche sowie
 Preisfreigaben und fehlenden Browserspeicher. JavaScript-Syntax ebenfalls geprüft.
 Die Browser-Sichtprüfung bleibt aufgrund der bereits dokumentierten URL-Richtlinie
 offen. Kein Deployment, Commit oder Push. Nächster Umsetzungsschritt: Etappe 3.
+
+## Etappe 3: Ausstellungen und Entwicklung umgesetzt
+
+Ausstellungen: Culture Screen und Mental Load mit Plakaten, Werkverweisen und
+zugeordneten Fotos; dazu neun frühere Einträge mit verfügbaren Plakaten bzw.
+Veranstaltungsmotiven. Mental Load nennt Bad Ischl, Venedig (Palazzo Mora) und Wien.
+Kein Katalogbildschirmfoto und keine Linie innerhalb eines Ausstellungsbeitrags.
+Rollen entsprechend Nutzerkorrekturen: eigene Beiträge, gemeinsame Organisation,
+Gruppenteilnahme, Bauamt Seeham als Einzelausstellung sowie Video-/VR-Beitrag zur
+Eröffnung von Liebesfreud und Liebesleid. Elf Ausstellungseinträge insgesamt.
+
+Entwicklung: Bergbauspiel mit Team & Credits, Stickerpass (Originalzuschnitt),
+Inside Mental Load, Zeitleitung und Sehe dich. Verknüpfungen zu bestehenden
+Werkseiten, keine duplizierten Werkseiten. Eigenanteile ausdrücklich benannt,
+Prof. Dr. Sylke Hilberg durchgehend mit Titel, fremde E-Mail-Adressen ausgelassen.
+Externe Inhalte sind nur verlinkt; kein Tracking oder externe Medienabrufe.
+Direkte Anfragedialoge oben, unten und pro Projekt mit passendem Betreff.
+
+16 zusätzliche lokale WebP-Bilder wurden aus bereits ausgewählten Originalen
+verkleinert, ohne neuen Zuschnitt. Herkunft: design/ausstellungen-v1 und
+ design/entwicklung-projekte-v1 im Werkverzeichnis. Foto-Credits sind vor
+Veröffentlichung noch zuzuordnen. Quellen und frühere Sichtung sind dort in den
+Entwurfsnotizen dokumentiert; bestehende Entwurfstexte wurden übertragen.
+
+Prüfungen: 14 HTML-Seiten, 400 lokale Verweise; Kategorien-, Mailto- und
+Navigationstests bestanden. check_events.py prüft Rollen, Teamnamen, Projekt- und
+Werkverknüpfungen sowie eingebundene Bildauswahl. Keine Browser-Sichtprüfung
+aufgrund der dokumentierten URL-Sicherheitsrichtlinie. Noch nicht veröffentlicht;
+kein Commit oder Push ausgeführt. Nächste Etappe: Workshops und aktuelle Termine.
