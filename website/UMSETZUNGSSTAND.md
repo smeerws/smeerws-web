@@ -121,3 +121,40 @@ Navigationstests bestanden. check_events.py prüft Rollen, Teamnamen, Projekt- u
 Werkverknüpfungen sowie eingebundene Bildauswahl. Keine Browser-Sichtprüfung
 aufgrund der dokumentierten URL-Sicherheitsrichtlinie. Noch nicht veröffentlicht;
 kein Commit oder Push ausgeführt. Nächste Etappe: Workshops und aktuelle Termine.
+
+## Etappe 4 – 1. Dezember 2026: Workshops und aktuelle Termine umgesetzt
+
+Sechs Hauptangebote aus dem abgestimmten Entwurf in website/data/workshops.json;
+Spacemania als Arbeitstitel. Keine unbestätigten Workshopbilder, kein Action
+Painting und kein HoloFan als fertiges Angebot. Frühere Bildungswerk-Konditionen,
+Ferienhitpreise und vorläufige Teilnehmerpreis-Kalkulationen werden nicht importiert.
+
+Aktuelle Termine stehen vor der Gruppenübersicht in umrandeten Karten. Der
+Hinweis Kein passender Termin dabei? ist ein eigener, grau hinterlegter Bereich.
+Gruppenangebote sind durch Überschrift, Erklärung und Trennlinie davon getrennt.
+Direkte Gruppen- und Terminwunschanfragen im bestehenden E-Mail-Dialog; keine
+zusätzlichen Navigationsschritte. Angebote verlinken zum passenden Termin, wenn
+einer vorhanden ist, andernfalls zur vollständigen Terminübersicht.
+
+Ein bestätigter Termin in workshop-events.json: Cardboardmania, 4. Jänner 2027,
+14–17 Uhr, Atelier Lodenfrei Bad Ischl, 25 Euro pro Person inklusive Materialien.
+Veranstalterin DI Susanne Meerwald-Stadler / smeerws, Anmeldung per E-Mail an
+hello@smeerws.at. Keine behaupteten freien Plätze oder automatische Zusage.
+Die Altersangabe des allgemeinen Gruppenangebots bleibt dort; für den konkreten
+Termin ist der Altersrahmen noch zu bestätigen. Ebenso Mindestteilnehmerzahl,
+Anmeldeschluss und Buchungsbedingungen vor Veröffentlichung klären, nicht erfinden.
+
+Datenmodell unterstützt eigene E-Mail-Anmeldung sowie konkrete HTTPS-Terminlinks
+für Bildungswerk, PH, Ferienhit und weitere Veranstalter. Keine erfundenen
+externen Termine. Externe Anmeldungen umgehen den eigenen Dialog. Preise und
+Leistungen sind pro Termin hinterlegt. Veraltete oder abgesagte Termine werden
+beim nächsten Build aus der aktuellen Übersicht entfernt. Vor Veröffentlichung
+und Terminänderungen neu bauen; es gibt keinen laufenden Terminserver.
+Die Datumsentscheidung verwendet Wien (CET/CEST), ohne tzdata-Abhängigkeit.
+
+Prüfungen: 14 Seiten, 409 lokale Verweise, Werk-/Kategorie-, Menü- und
+Ausstellungsprüfungen erfolgreich. check_workshops.py prüft sechs Angebote,
+Termin und Preis, Gruppenanfragen, alle Anmeldewege, abgelaufene Termine,
+unsichere externe URLs und Wiener Datumsgrenzen. Browser-Sichtprüfung bleibt
+aufgrund der dokumentierten URL-Richtlinie offen. Lokal, ohne Deployment,
+Commit oder Push. Nächste Etappe: Über mich, Kontakt und Rechtstexte sowie Gesamtprüfung.

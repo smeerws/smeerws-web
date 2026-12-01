@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "vr-einstieg",
+    "title": "Willkommen in der virtuellen Welt!",
+    "description": "VR-Brillen ausprobieren und unterschiedliche Anwendungen entdecken. Ein Einstieg ohne Vorkenntnisse.",
+    "duration": "2 Stunden",
+    "audience": "Gruppengröße und Altersrahmen nach Absprache",
+    "working_title": false
+  },
+  {
+    "slug": "bilder-lebendig",
+    "title": "Wenn Bilder lebendig werden",
+    "description": "Gestalten Sie ein analoges Kunstwerk und erweitern Sie es mit KI und Augmented Reality um digitale Inhalte.",
+    "duration": "4 Stunden inklusive Pause",
+    "audience": "Ab 16 Jahren / maximal 10 Personen",
+    "working_title": false
+  },
+  {
+    "slug": "kunst-vr",
+    "title": "Analoge Kunst trifft Virtual Reality",
+    "description": "Von der Skizze zum Bild und zum räumlichen Kunstwerk in Open Brush. Die VR-Arbeiten können anschließend online erkundet werden.",
+    "duration": "4 Stunden inklusive Pause",
+    "audience": "Ab 12 Jahren / maximal 8 Personen",
+    "working_title": false
+  },
+  {
+    "slug": "smartglasses",
+    "title": "Smartglasses – die Zukunft vor Augen?",
+    "description": "Lernen Sie intelligente Brillen kennen und probieren Sie ausgewählte Geräte aus. Gemeinsam diskutieren wir Möglichkeiten, Grenzen und Privatsphäre.",
+    "duration": "2 Stunden / interaktiver Vortrag",
+    "audience": "Ab 16 Jahren / empfohlen maximal 10–12 Personen",
+    "working_title": false
+  },
+  {
+    "slug": "spacemania",
+    "title": "Spacemania",
+    "description": "Kinder erkunden virtuelle Welten und gestalten ein Bild mit Papier und Farbe sowie ein räumliches Bild in VR.",
+    "duration": "3,5 Stunden",
+    "audience": "9–12 Jahre / maximal 10 Kinder",
+    "working_title": true
+  },
+  {
+    "slug": "cardboardmania",
+    "title": "Cardboardmania",
+    "description": "Kinder bauen und gestalten eine eigene Bewegungsmaschine aus Karton, die sich mit einer Kurbel in Gang setzen lässt.",
+    "duration": "4 Stunden",
+    "audience": "9–12 Jahre / 8–10 Kinder",
+    "working_title": false
+  }
+]

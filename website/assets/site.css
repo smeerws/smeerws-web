@@ -216,3 +216,35 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px
  .exhibition-row figure { max-width: 300px; }
  .request-section { flex-direction: column; gap: 20px; }
 }
+/* Clear separation between scheduled dates and group offerings. */
+.workshop-entry-links { display: flex; flex-wrap: wrap; gap: 12px 35px; margin-top: 20px; }
+.workshop-dates { border-top: 1px solid var(--line); padding-block: 45px 60px; scroll-margin-top: 25px; }
+.workshop-dates > p, .group-offerings > p { max-width: 1000px; margin-top: 25px; }
+.workshop-event { border: 2px solid var(--ink); padding: clamp(22px, 3vw, 40px); margin-top: 35px; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 40px; }
+.workshop-event h3 { font-size: clamp(28px, 3vw, 40px); line-height: 1.2; margin-block: 16px 25px; }
+.event-date { font-weight: bold; font-size: 22px; }
+.workshop-event .material-note { margin-top: 20px; }
+.event-price { font-size: 26px; font-weight: bold; }
+.workshop-event .inquiry-link { background: var(--ink); color: white; padding: 14px 18px; }
+.date-request { background: #f2f2f2; padding: clamp(22px, 3vw, 40px); margin-top: 35px; }
+.date-request h3 { margin-top: 0; font-size: 26px; line-height: 1.25; }
+.group-offerings { padding-block: 45px 60px; border-top: 1px solid var(--ink); }
+.workshop-offers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 45px 65px; margin-top: 50px; }
+.workshop-offer { min-width: 0; border-top: 1px solid var(--line); padding-top: 25px; display: flex; flex-direction: column; align-items: flex-start; }
+.workshop-offer h3 { font-size: clamp(27px, 2.5vw, 36px); line-height: 1.2; margin-block: 25px 35px; overflow-wrap: anywhere; }
+.offer-facts { margin-top: auto; padding-top: 35px; }
+.offer-facts p + p { margin-top: 10px; }
+.workshop-offer .inquiry-link { margin-block: 25px 0; }
+.date-link { font-size: 15px; }
+.workshop-paths { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 65px; }
+.workshop-paths h2 { font-size: clamp(28px, 3vw, 42px); }
+.workshop-paths p { margin-top: 25px; }
+.no-events { padding-block: 30px; }
+@media (max-width: 760px) {
+ .workshop-event, .workshop-offers, .workshop-paths { grid-template-columns: minmax(0, 1fr); }
+ .workshop-event { gap: 25px; }
+ .workshop-offers { gap: 45px; }
+ .workshop-dates h2, .group-offerings h2 { font-size: clamp(30px, 8vw, 45px); }
+ .workshop-paths { gap: 45px; }
+ .workshop-entry-links { gap: 4px; flex-direction: column; align-items: flex-start; }
+}

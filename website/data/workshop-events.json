@@ -1,0 +1,19 @@
+[
+  {
+    "id": "cardboardmania-2027-01-04",
+    "workshop": "cardboardmania",
+    "title": "Cardboardmania",
+    "date": "2027-01-04",
+    "start": "14:00",
+    "end": "17:00",
+    "venue": "Atelier Lodenfrei, Bad Ischl",
+    "organizer": "DI Susanne Meerwald-Stadler / smeerws",
+    "price_eur": 25,
+    "included": "Materialien",
+    "registration": {
+      "route": "own",
+      "email": "hello@smeerws.at"
+    },
+    "status": "scheduled"
+  }
+]

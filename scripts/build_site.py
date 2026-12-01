@@ -5,6 +5,7 @@ from shutil import copytree
 from string import Template
 from art_pages import load_works, gallery, detail
 from event_pages import exhibitions, development
+from workshop_pages import workshops
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "website"
@@ -58,7 +59,7 @@ def build() -> None:
         "Kunst von DI Susanne Meerwald-Stadler: Malerei, Objekte und digitale Räume. Ausgewählte Werke, Ausstellungen, Entwicklung und Workshops.", home,
     ), encoding="utf-8")
     for filename, (title, text, stage) in PAGES.items():
-        if stage in [2, 3]:
+        if stage in [2, 3, 4]:
             continue
         content = f'''<article class="draft-page">
           <p class="eyebrow">Vorschauseite</p><h1>{escape(title)}</h1>
@@ -68,6 +69,7 @@ def build() -> None:
         </article>'''
         (OUTPUT / filename).write_text(layout(filename, title, text, content), encoding="utf-8")
     works = load_works(SOURCE)
+    (OUTPUT / 'workshops.html').write_text(layout('workshops.html', 'Workshops & Vorträge', 'Workshops für Gruppen und aktuelle Termine zur Einzelanmeldung mit DI Susanne Meerwald-Stadler.', workshops(SOURCE)), encoding='utf-8')
     for filename, title, content in [('ausstellungen.html', 'Ausstellungen', exhibitions(SOURCE)), ('entwicklung.html', 'Entwicklung & interaktive Projekte', development(SOURCE))]:
         (OUTPUT / filename).write_text(layout(filename, title, title + ' von DI Susanne Meerwald-Stadler.', content), encoding='utf-8')
     (OUTPUT / 'kunst.html').write_text(layout('kunst.html', 'Kunst', 'Ausgewählte Malerei, Objekte, Installationen und digitale Erweiterungen von DI Susanne Meerwald-Stadler.', gallery(works)), encoding='utf-8')
