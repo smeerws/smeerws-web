@@ -1,31 +1,46 @@
 # Vor Veröffentlichung
 
-Stand: 1. Dezember 2026. Umsetzung lokal; kein Deployment, kein Commit oder Push.
+Stand: 4. Dezember 2026. Der Build ist startklar: kein Vorschauhinweis, kein
+`noindex`, `robots.txt` erlaubt Indexierung, Sitemap, 404-Seite und Weiterleitungen
+der alten Pelican-Adressen (`website/server/.htaccess`) sind enthalten.
+Die Datenschutzerklärung beschreibt den heutigen Betrieb ohne Platzhalter.
 
-Noch zu erledigen:
+## Für den Start (Dezember 2026, bestehendes Keyweb-Hosting)
 
-- Serverbetrieb konkretisieren: eigener oder gemieteter Server, Betreiber/Anbieter,
-  Standort, technische Empfänger/CDN, Serverprotokolle und Speicherfristen,
-  Auftragsverarbeitung und etwaige Drittlandübermittlungen. Nutzerin bestätigt
-  einen vorgesehenen Server, weitere Details sind noch offen.
-- E-Mail-Dienst und Verarbeitung für hello@smeerws.at, Löschpraxis und gesetzliche
-  Aufbewahrung festlegen. Danach markierte Absätze im Datenschutz aktualisieren.
-- Foto-Credits für Ausstellungsbilder zuordnen; AR-/VR-Aufnahmen und Workshopfotos
-  fehlen noch. Der aktuelle Stand benennt fehlende digitale Ansichten.
-- Cardboardmania: Altersrahmen dieses Termins, Mindestteilnahme, Anmeldeschluss
-  und Buchungsbedingungen bestätigen. Keine unbekannten Platzkontingente ergänzen.
-- Browserprüfung auf Desktop und Mobilgeräten: Textüberläufe, Navigation,
-  Kategorien/Sortierung, Anfragedialoge per Tastatur, Escape/Fokusrückgabe und
-  tatsächliches Öffnen des E-Mail-Programms. Automatisierter Browserzugriff wurde
-  zuvor durch die URL-Sicherheitsrichtlinie blockiert; keine Sichtprüfung behauptet.
-- Auf dem Zielserver Netzwerkaufrufe, Logs, Speicher/Cookies und Referrer prüfen.
-  Lokaler Code lädt keine Fremdmedien, Analyse-Skripte oder externen Schriftarten.
-- Finale Domain, HTTPS, Weiterleitungen alter Pelican-URLs, Fehlerseite und
-  Suchmaschinen-Metadaten für den tatsächlichen Betrieb festlegen. Historische
-  Pelican-Dateien werden nicht vom neuen Build verwendet.
-- Vor Veröffentlichung neu bauen (Termine werden beim Build aktualisiert),
-  alle Prüfskripte aus README ausführen, anschließend Vorschauhinweis, noindex
-  und robots.txt-Sperre bewusst anpassen. Bis dahin lokale Vorschau behalten.
+- Alte Website auf dem Server sichern, bevor sie ersetzt wird.
+- Server holt das Repository von GitHub und baut: `python3 scripts/build_site.py`
+  (Python 3.10 oder neuer). Das Webverzeichnis der Domain zeigt **nur** auf `dist/`,
+  niemals auf das ganze Repository.
+- Apache muss `.htaccess` mit `AllowOverride FileInfo` (und `AuthConfig` für
+  `Require`) erlauben, sonst greifen Weiterleitungen und 404-Seite nicht.
+- Nach dem Hochladen live prüfen: Startseite, eine alte Adresse (z. B.
+  `/pages/about.html` → `/ueber-mich.html`), eine falsche Adresse (404-Seite),
+  HTTPS, Netzwerkaufrufe/Cookies im Browser.
+- Auf dem Handy „Werk anfragen“ antippen: öffnet sich das E-Mail-Programm?
+
+## Bewusst zurückgestellt
+
+- **AVV mit Keyweb:** derzeit nicht vorhanden. Von der Nutzerin bewusst bis zur
+  Neueinrichtung bei Keyweb im Jänner 2027 zurückgestellt. Dann zusammen mit der
+  Bestellung abschließen.
+- **Log-Frist:** laut Auskunft rotierende Löschung, Erklärung nennt höchstens zwölf
+  Monate. Bei der Neueinrichtung kürzer stellen (z. B. 14 Tage) und Text anpassen.
+- **Gmail-Weiterleitung und Google Drive:** in der Erklärung offen benannt,
+  einschließlich möglicher USA-Übermittlung (EU-US Data Privacy Framework).
+  Bei der Neueinrichtung prüfen, ob die Weiterleitung entfallen kann; Gültigkeit
+  des Data Privacy Framework vor Veröffentlichung kurz bestätigen.
+
+## Laufend nach dem Start
+
+- Jährliche Lösch-Routine im Jänner: siehe `DATENSCHUTZ-ROUTINE.md`.
+
+## Noch offen, aber kein Hindernis für den Start
+
+- Foto-Credits für Ausstellungsbilder; AR-/VR-Aufnahmen, Videos zu „Zeitleitung“
+  und „Was man nicht sieht“, Workshopfotos.
+- Cardboardmania: Altersrahmen, Mindestteilnahme, Anmeldeschluss und
+  Buchungsbedingungen bestätigen.
+- Werkkarten mit QR-Code erst drucken, wenn die Seite unter smeerws.at läuft.
 
 Rechtsquellen für die redaktionelle Prüfung am 1. Dezember 2026:
 
@@ -34,12 +49,5 @@ Rechtsquellen für die redaktionelle Prüfung am 1. Dezember 2026:
 - Datenschutzbehörde: https://dsb.gv.at/faqs/faq
 
 Unternehmensangaben stammen aus den von der Nutzerin bestätigten Dokumenten,
-nicht aus einer behaupteten aktuellen externen Registerprüfung.
-
-Aktualisierung zur Serverauskunft: Keyweb AG, Neuwerkstraße 45/46, 99084 Erfurt,
-Deutschland, ist als Hostinginfrastruktur und E-Mail-Serverstandort ergänzt.
-Server und Backups laut Auskunft Deutschland; Apache-Logs rotieren innerhalb
-eines Jahres. Die obigen Anbieterfragen sind damit teilweise erledigt. Offen:
-Log-Datenfelder und tatsächliche Löschung (Rotation ist keine Löschbestätigung),
-Backupfristen, E-Mail-Aufbewahrung sowie AVV/Vertragskette. Keine Aussage treffen,
-dass wegen fehlendem Tracking keine personenbezogenen Daten verarbeitet werden.
+nicht aus einer behaupteten aktuellen externen Registerprüfung. Die
+Datenschutzerklärung ist keine Rechtsberatung; eine fachliche Prüfung wird empfohlen.
