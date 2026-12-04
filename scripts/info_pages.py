@@ -1,4 +1,4 @@
-"""Personal, contact and local draft legal pages."""
+"""Personal, contact and legal pages."""
 from html import escape as e
 from event_pages import read, inquiry, dialog
 
@@ -42,24 +42,16 @@ def imprint(source):
 def privacy(source):
     sections = []
     overrides = {
-        'Keine Reichweitenmessung und kein Tracking': ['Die hier umgesetzte Website verwendet keine Analyse-, Marketing- oder Trackingdienste. Es findet keine werbliche Profilbildung statt. Schriftarten und Bilder werden mit der Website ausgeliefert; externe Karten, Videos und Social-Media-Inhalte werden nicht automatisch geladen.'],
-        'Cookies und lokale Speicherung': ['Die hier umgesetzte Website setzt keine Cookies und verwendet weder Local Storage noch Session Storage. Angaben im Anfragedialog werden nur im geöffneten Browser verarbeitet, um eine E-Mail vorzubereiten. Sie werden nicht an einen Website-Server gesendet.'],
+        'Keine Reichweitenmessung und kein Tracking': ['Diese Website verwendet keine Analyse-, Marketing- oder Trackingdienste. Es findet keine werbliche Profilbildung statt. Schriftarten und Bilder werden mit der Website ausgeliefert; externe Karten, Videos und Social-Media-Inhalte werden nicht automatisch geladen.'],
+        'Cookies und lokale Speicherung': ['Diese Website setzt keine Cookies und verwendet weder Local Storage noch Session Storage. Angaben im Anfragedialog werden nur im geöffneten Browser verarbeitet, um eine E-Mail vorzubereiten. Sie werden nicht an einen Website-Server gesendet.'],
         'Links zu externen Angeboten': ['Videos, AR-Anwendungen, Spiele und externe Anmeldeseiten werden lediglich verlinkt, nicht eingebettet. Erst wenn Sie einen externen Link öffnen, wird eine Verbindung zur Zielseite hergestellt. Dabei können insbesondere Ihre IP-Adresse und technische Verbindungsdaten an deren Anbieter übermittelt werden. Für die Verarbeitung auf der Zielseite gelten die dortigen Datenschutzhinweise. Die Website verwendet keine Klickmessung und unterbindet die Übermittlung der verweisenden Seitenadresse durch die Referrer-Einstellung.'],
         'Workshoptermine und Buchungen': ['Sie können eigene Workshoptermine per E-Mail anfragen oder ein Gruppenangebot anfordern. Die Website bestätigt keine Buchungen und verarbeitet keine Zahlungen. Bei Terminen externer Veranstalter führt der Anmeldelink zu deren Website; Anmeldung und Buchungsabwicklung erfolgen dort. Eine Anfrage ist keine Newsletteranmeldung.'],
     }
     for title, paragraphs in read(source, 'privacy.json')['sections']:
-        if title == 'Stand und noch offene Angaben':
-            continue
         content = []
         for text in overrides.get(title, paragraphs):
             if text.startswith('['):
-                # Preserve actual operational unknowns, rather than inventing providers.
-                if title == 'Speicherung von Namenslisten in Google Drive':
-                    content.append(f'<aside class="legal-pending">{e(text.strip("[]"))}</aside>')
-                elif title in ['Betrieb und Hosting der Website', 'Kontakt und Anfragen per E-Mail']:
-                    text = ('Vor Veröffentlichung zu klären: Welche personenbezogenen Daten enthalten die Apache-Protokolle? Wann werden sie tatsächlich gelöscht, auch in Backups? Genannt wurde eine Rotation innerhalb eines Jahres; Rotation allein bestätigt keine Löschung. Die Auftragsverarbeitung und Vertragskette mit Keyweb sowie mögliche weitere technische Empfänger sind noch zu prüfen.' if title == 'Betrieb und Hosting der Website' else 'Vor Veröffentlichung zu ergänzen: konkrete Löschpraxis und Aufbewahrungsfristen für abgeschlossene E-Mail-Anfragen und Backups. Vertrags- und Zugriffsverhältnisse der technischen Betreuung sowie etwaige weitere Empfänger oder Drittlandübermittlungen sind zu prüfen.')
-                    content.append(f'<aside class="legal-pending">{e(text)}</aside>')
-                continue
+                raise ValueError(f'Offener Platzhalter in privacy.json ({title}): {text[:60]}')
             text = text.replace('Für die geplante erste Website-Version ist kein serverseitiges Kontaktformular vorgesehen.', 'Die Website verwendet kein serverseitiges Kontaktformular.')
             text = text.replace('Eine automatisierte Entscheidungsfindung einschließlich Profiling ist für die Website nicht vorgesehen.', 'Die Website verwendet keine automatisierte Entscheidungsfindung einschließlich Profiling.')
             if title == 'Beschwerderecht':
@@ -67,4 +59,4 @@ def privacy(source):
             else:
                 content.append(f'<p>{e(text)}</p>')
         sections.append(f'<section><h2>{e(title)}</h2>{"".join(content)}</section>')
-    return f'''<article class="legal-page"><p class="eyebrow">Rechtliche Angaben / lokaler Entwurf</p><h1>Datenschutz</h1><aside class="legal-pending">Dieser Entwurf beschreibt die lokale Umsetzung. Vor Veröffentlichung müssen die gekennzeichneten Angaben zum Serverbetrieb, E-Mail-Dienst und zur Aufbewahrung ergänzt und die tatsächliche Serverkonfiguration geprüft werden.</aside>{''.join(sections)}<p class="legal-date">Entwurfsstand: 1. Dezember 2026</p></article>'''
+    return f'''<article class="legal-page"><p class="eyebrow">Rechtliche Angaben</p><h1>Datenschutz</h1>{''.join(sections)}<p class="legal-date">Stand: 4. Dezember 2026</p></article>'''

@@ -21,6 +21,7 @@ node scripts/check_art.cjs
 python scripts/check_events.py
 python scripts/check_workshops.py
 python scripts/check_info.py
+python scripts/check_redirects.py
 ```
 
 Die Ausgabe liegt in `dist/`. Diese Dateien sind generiert und werden nicht

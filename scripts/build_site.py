@@ -1,7 +1,7 @@
-"""Build the local v2 preview using only the Python standard library."""
+"""Build the website into dist/ using only the Python standard library."""
 from html import escape
 from pathlib import Path
-from shutil import copytree
+from shutil import copy2, copytree
 from string import Template
 from art_pages import load_works, gallery, detail
 from event_pages import exhibitions, development
@@ -11,6 +11,11 @@ from info_pages import about, contact, imprint, privacy
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "website"
 OUTPUT = ROOT / "dist"
+SITE_URL = "https://smeerws.at"
+
+NOT_FOUND = '''<section class="page-intro"><p class="eyebrow">Fehler 404</p><h1>Diese Seite gibt es nicht (mehr).</h1>
+<p>Die Website wurde neu gestaltet, manche alten Adressen sind deshalb weggefallen.</p>
+<p><a class="text-link" href="index.html">Zur Startseite ↗</a> <a class="text-link" href="kunst.html">Kunst ansehen ↗</a> <a class="text-link" href="kontakt.html">Kontakt ↗</a></p></section>'''
 
 NAV = [
     ("Kunst", "kunst.html"),
@@ -59,8 +64,15 @@ def build() -> None:
         ('datenschutz.html', 'Datenschutz', privacy(SOURCE)),
     ]:
         (OUTPUT / filename).write_text(layout(filename, title, title + ' – smeerws, DI Susanne Meerwald-Stadler.', content), encoding='utf-8')
-    (OUTPUT / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
-    print(f"Built {len(list(OUTPUT.glob('*.html')))} local preview pages in {OUTPUT}")
+    not_found = layout('404.html', 'Seite nicht gefunden', 'Diese Seite gibt es auf smeerws.at nicht (mehr).', NOT_FOUND)
+    # Die Fehlerseite wird unter beliebigen Adressen ausgeliefert, daher absolute Basis.
+    (OUTPUT / '404.html').write_text(not_found.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n  <base href="/">\n  <meta name="robots" content="noindex">', 1), encoding='utf-8')
+    copy2(SOURCE / 'server' / '.htaccess', OUTPUT / '.htaccess')
+    pages = sorted(p.name for p in OUTPUT.glob('*.html') if p.name != '404.html')
+    urls = ''.join(f'  <url><loc>{SITE_URL}/{"" if p == "index.html" else p}</loc></url>\n' for p in pages)
+    (OUTPUT / 'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n', encoding='utf-8')
+    (OUTPUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
+    print(f"Built {len(pages)} pages (+ 404) in {OUTPUT}")
 
 
 if __name__ == "__main__":

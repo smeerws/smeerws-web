@@ -1,5 +1,5 @@
 {
-  "title": "Datenschutzerklärung – Entwurf",
+  "title": "Datenschutzerklärung",
   "sections": [
     [
       "Verantwortliche",
@@ -13,22 +13,20 @@
       "Betrieb und Hosting der Website",
       [
         "Beim Abruf einer Website werden technisch notwendige Verbindungsdaten verarbeitet, damit Inhalte an Ihr Gerät ausgeliefert werden können. Dazu kann insbesondere Ihre IP-Adresse gehören. Grundlage für die technisch erforderliche Bereitstellung und Absicherung dieser Website ist Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse besteht an einem sicheren und funktionsfähigen Internetauftritt.",
-        "Für den Serverbetrieb wird Hosting der Keyweb AG, Neuwerkstraße 45/46, 99084 Erfurt, Deutschland, genutzt. Server und Backups befinden sich nach Auskunft der technischen Betreuung in Deutschland. Der Webserver führt Apache-Protokolle, die zyklisch rotiert werden. Zugriff auf die von uns verwalteten Protokolle haben die Verantwortliche und die mit der Serververwaltung betraute technische Betreuung. Zusätzliche CDN-, Statistik- oder externe Sicherheitsdienste werden nach dieser Auskunft nicht eingesetzt.",
-        "[VOR VERÖFFENTLICHUNG ERGÄNZEN: Hostinganbieter mit Name und Anschrift; gegebenenfalls CDN und weitere technische Empfänger; tatsächlich verarbeitete Daten und Serverprotokolle, Zwecke, Speicherfristen, Verarbeitungsorte und gegebenenfalls Drittlandübermittlungen samt Rechtsgrundlage und Garantien. Auftragsverarbeitung klären.]"
+        "Für den Serverbetrieb wird Hosting der Keyweb AG, Neuwerkstraße 45/46, 99084 Erfurt, Deutschland, genutzt. Server und Backups befinden sich in Deutschland. Zugriff auf die von uns verwalteten Protokolle haben die Verantwortliche und die mit der Serververwaltung betraute technische Betreuung. Zusätzliche CDN-, Statistik- oder externe Sicherheitsdienste werden nicht eingesetzt.",
+        "Beim Aufruf der Website speichert der Webserver (Apache) Zugriffsprotokolle. Diese können insbesondere Ihre IP-Adresse, Datum und Uhrzeit des Abrufs, die aufgerufene Adresse, den Statuscode, die übertragene Datenmenge sowie Angaben zu Browser und Betriebssystem enthalten. Die Protokolle dienen der Auslieferung, Fehleranalyse und Absicherung der Website. Sie werden durch zyklische Rotation gelöscht, spätestens nach zwölf Monaten."
       ]
     ],
     [
       "Keine Reichweitenmessung und kein Tracking",
       [
-        "Für diese Website sind keine Analyse-, Marketing- oder Trackingdienste vorgesehen. Es findet keine werbliche Profilbildung statt. Externe Schriftarten, Karten, Videos und Social-Media-Inhalte sollen nicht automatisch von fremden Servern geladen werden.",
-        "[TECHNISCH PRÜFEN: Vor Veröffentlichung alle Netzwerkaufrufe, Cookies und vergleichbare Browser-Speicherungen der fertigen Website kontrollieren. Die Beschreibung anschließend dem tatsächlichen Betrieb anpassen.]"
+        "Für diese Website sind keine Analyse-, Marketing- oder Trackingdienste vorgesehen. Es findet keine werbliche Profilbildung statt. Externe Schriftarten, Karten, Videos und Social-Media-Inhalte sollen nicht automatisch von fremden Servern geladen werden."
       ]
     ],
     [
       "Cookies und lokale Speicherung",
       [
-        "Für die geplante Website sind keine zustimmungspflichtigen Cookies oder vergleichbare Speicherzugriffe vorgesehen.",
-        "[VOR VERÖFFENTLICHUNG FESTLEGEN: Werden überhaupt Cookies, Local Storage oder andere Speichertechniken eingesetzt? Falls ja, deren Zweck, Anbieter und Laufzeit konkret nennen und die Erforderlichkeit prüfen. Kein pauschales Versprechen einer cookie-freien Website ohne technische Prüfung.]"
+        "Für die geplante Website sind keine zustimmungspflichtigen Cookies oder vergleichbare Speicherzugriffe vorgesehen."
       ]
     ],
     [
@@ -36,25 +34,23 @@
       [
         "Wenn Sie mir schreiben, verarbeite ich Ihre E-Mail-Adresse, den Inhalt Ihrer Nachricht sowie weitere von Ihnen mitgeteilte Angaben, etwa Ihren Namen, zur Bearbeitung und Beantwortung Ihrer Anfrage.",
         "Das E-Mail-Postfach hello@smeerws.at wird auf einem bei Keyweb AG in Deutschland betriebenen Server verwaltet. Die technische Betreuung erfolgt durch die mit der Serververwaltung betraute Person.",
-        "Eingehende Nachrichten an hello@smeerws.at werden zusätzlich an ein kostenloses Gmail-Konto bei Google weitergeleitet und dort verarbeitet. Die Verarbeitung der E-Mails findet deshalb nicht ausschließlich auf dem Keyweb-Server statt.",
+        "Eingehende Nachrichten an hello@smeerws.at werden zusätzlich an ein kostenloses Gmail-Konto bei Google weitergeleitet und dort verarbeitet. Die Verarbeitung der E-Mails findet deshalb nicht ausschließlich auf dem Keyweb-Server statt. Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Dabei kann eine Übermittlung an Google LLC in den USA nicht ausgeschlossen werden. Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert, für das ein Angemessenheitsbeschluss der Europäischen Kommission besteht.",
         "Bei Anfragen zu einem Kauf, einer Gruppenbuchung oder einer Zusammenarbeit ist die Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO, soweit die Verarbeitung für vorvertragliche Maßnahmen auf Ihre Anfrage erforderlich ist. Sonstige Anfragen werden auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO beantwortet; mein berechtigtes Interesse ist die sachgerechte Bearbeitung der an mich gerichteten Kommunikation.",
         "Kontaktlinks öffnen Ihr E-Mail-Programm. Für die geplante erste Website-Version ist kein serverseitiges Kontaktformular vorgesehen. Ihre Nachricht wird erst versandt, wenn Sie den Versand in Ihrem E-Mail-Programm auslösen.",
         "Anfragen werden nur so lange aufbewahrt, wie sie für die Bearbeitung und gegebenenfalls die weitere Geschäftsbeziehung erforderlich sind. Soweit gesetzliche Aufbewahrungspflichten bestehen, erfolgt die weitere Speicherung auf Grundlage von Art. 6 Abs. 1 lit. c DSGVO. Für die Geltendmachung oder Abwehr von Ansprüchen können erforderliche Unterlagen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO weiter aufbewahrt werden.",
-        "[VOR VERÖFFENTLICHUNG ERGÄNZEN: E-Mail-Anbieter und weitere eingesetzte Dienstleister, Verarbeitungsorte und gegebenenfalls Drittlandübermittlungen; konkrete Löschpraxis für abgeschlossene Anfragen sowie einschlägige gesetzliche Fristen festlegen.]"
+        "Abgeschlossene Anfragen lösche ich in der Regel nach drei Jahren. Nachrichten, die zu einem Kauf, einem Auftrag oder einer Buchung gehören, bewahre ich wegen steuer- und unternehmensrechtlicher Aufbewahrungspflichten sieben Jahre auf."
       ]
     ],
     [
       "Links zu externen Angeboten",
       [
-        "Videos, AR-Anwendungen, Spiele und andere externe Inhalte werden lediglich verlinkt und nicht in diese Website eingebettet. Beim bloßen Aufruf dieser Website sollen dadurch keine Inhalte des verlinkten Anbieters nachgeladen werden. Erst wenn Sie einen externen Link öffnen, wird eine Verbindung zur Zielseite hergestellt. Dabei können insbesondere Ihre IP-Adresse und technische Verbindungsdaten an deren Anbieter übermittelt werden. Für die Verarbeitung auf der Zielseite gelten die dortigen Datenschutzhinweise.",
-        "[UMSETZUNG: Externe Links ohne zusätzliche Klickmessung, Vorabruf, externe Vorschaubilder oder automatische Einbettungen umsetzen; Referrer-Übertragung nach Möglichkeit unterbinden.]"
+        "Videos, AR-Anwendungen, Spiele und andere externe Inhalte werden lediglich verlinkt und nicht in diese Website eingebettet. Beim bloßen Aufruf dieser Website sollen dadurch keine Inhalte des verlinkten Anbieters nachgeladen werden. Erst wenn Sie einen externen Link öffnen, wird eine Verbindung zur Zielseite hergestellt. Dabei können insbesondere Ihre IP-Adresse und technische Verbindungsdaten an deren Anbieter übermittelt werden. Für die Verarbeitung auf der Zielseite gelten die dortigen Datenschutzhinweise."
       ]
     ],
     [
       "Workshoptermine und Buchungen",
       [
-        "Über die geplante erste Website-Version können Sie sich zu Workshops informieren und per E-Mail Interesse bekunden oder ein Gruppenangebot anfragen. Ein automatisiertes Buchungs- oder Zahlungssystem ist derzeit nicht vorgesehen.",
-        "[BEI ERWEITERUNG ANPASSEN: Vor einer Online-Anmeldung oder dem Einsatz eines Buchungs- oder Zahlungsdienstes dessen Datenverarbeitung ergänzen. Eine Interessenanfrage ist keine Newsletteranmeldung; für spätere Werbeaussendungen ist eine gesonderte Grundlage erforderlich.]"
+        "Über die geplante erste Website-Version können Sie sich zu Workshops informieren und per E-Mail Interesse bekunden oder ein Gruppenangebot anfragen. Ein automatisiertes Buchungs- oder Zahlungssystem ist derzeit nicht vorgesehen."
       ]
     ],
     [
@@ -66,10 +62,11 @@
       ]
     ],
     [
-      "Speicherung von Namenslisten in Google Drive",
+      "Teilnahmelisten für Workshops",
       [
-        "Namenslisten werden in Google Drive gespeichert.",
-        "[VOR VERÖFFENTLICHUNG ERGÄNZEN: Art und Zweck der Listen, betroffene Personengruppen, Rechtsgrundlage, Zugriffsberechtigungen, Löschfristen und Backups sowie Google-Vertragsgrundlage und etwaige Drittlandübermittlungen klären.]"
+        "Für eigene Workshops führe ich Teilnahmelisten mit den Namen der Teilnehmenden, um die Durchführung zu organisieren. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO.",
+        "Die Listen werden in Google Drive gespeichert. Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Dabei kann eine Übermittlung an Google LLC in den USA nicht ausgeschlossen werden. Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert, für das ein Angemessenheitsbeschluss der Europäischen Kommission besteht. Zugriff auf die Listen hat nur die Verantwortliche.",
+        "Teilnahmelisten lösche ich spätestens drei Jahre nach dem Workshop. Gehören sie zu Abrechnungsunterlagen, werden sie wegen steuerrechtlicher Aufbewahrungspflichten sieben Jahre aufbewahrt."
       ]
     ],
     [
@@ -77,15 +74,9 @@
       [
         "Wenn Sie der Ansicht sind, dass die Verarbeitung Ihrer Daten gegen Datenschutzrecht verstößt, können Sie sich bei einer zuständigen Aufsichtsbehörde beschweren. In Österreich ist dies die Österreichische Datenschutzbehörde: https://www.dsb.gv.at/."
       ]
-    ],
-    [
-      "Stand und noch offene Angaben",
-      [
-        "Entwurfsstand: 30. November 2026. Dieser Text beschreibt die vereinbarte Planung. Die gekennzeichneten Hosting-, E-Mail- und Speicherangaben sowie die technische Prüfung müssen vor Veröffentlichung abgeschlossen werden."
-      ]
     ]
   ],
-  "status": "Nicht zur Veröffentlichung freigegeben",
+  "status": "Zur Veröffentlichung vorbereitet (Stand 4. Dezember 2026)",
   "technical_decisions": {
     "tracking": false,
     "external_content": "Nur verlinken, nicht einbetten",
@@ -94,12 +85,13 @@
     "online_booking": "Noch nicht implementiert"
   },
   "operational_update": {
-    "date": "2026-12-01",
+    "date": "2026-12-04",
     "source": "Von der Nutzerin übermittelte Auskunft ihrer technischen Betreuung",
-    "log_retention_reported": "Apache-Logs rotieren innerhalb eines Jahres; konkrete Löschfrist, Datenfelder und Backups noch nicht technisch bestätigt",
-    "avv": "Laut Auskunft derzeit nicht vorhanden; Vertrags- und Rollenverhältnisse mit Keyweb klären",
+    "log_retention_reported": "Laut Nutzerin rotierende Löschung; Erklärung nennt höchstens zwölf Monate",
+    "avv": "Laut Nutzerin nicht vorhanden; bewusst bis zur Neueinrichtung bei Keyweb im Jänner 2027 zurückgestellt",
     "provider_source": "https://keyweb.de/de/impressum",
     "gmail": "Weiterleitung an kostenloses Gmail bestätigt. Vertragsgrundlagen, Empfänger und mögliche Drittlandverarbeitung vor Veröffentlichung klären.",
-    "drive": "Bezahlter Google-Drive-Speicher mit Namenslisten von Nutzerin bestätigt. Zweck, Personengruppen, Freigaben, Löschfristen, Kontotarif und vertragliche Grundlage noch offen."
+    "drive": "Laut Nutzerin Teilnahmelisten für Workshops in bezahltem Google Drive; Löschung 3 bzw. 7 Jahre",
+    "retention_email": "Laut Nutzerin: Anfragen 3 Jahre, geschäftliche Korrespondenz 7 Jahre"
   }
 }

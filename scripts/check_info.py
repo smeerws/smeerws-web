@@ -1,4 +1,4 @@
-"""Final static checks, without claiming server/browser QA."""
+"""Static checks for the public build (legal pages, contact data, no tracking)."""
 from build_site import OUTPUT, build
 
 
@@ -8,7 +8,10 @@ def check():
     for name, html in pages.items():
         assert 'Diese Folgeseite' not in html, name
         assert 'href="impressum.html"' in html and 'href="datenschutz.html"' in html
-        assert 'noindex, nofollow' in html
+        if name != '404.html':
+            assert 'noindex' not in html, name
+        assert 'preview-note' not in html and 'Lokale Vorschau' not in html, name
+        assert 'Entwurf' not in html and '[VOR VER' not in html, name
         assert '<iframe' not in html
         assert 'content="no-referrer"' in html
         assert '179254' not in html and '16.05.1980' not in html
@@ -21,14 +24,14 @@ def check():
     assert 'workshops.html#termine' in pages['kontakt.html']
     assert 'susanne-meerwald-stadler.webp' in pages['ueber-mich.html']
     privacy = pages['datenschutz.html']
-    assert privacy.count('class="legal-pending"') == 4
-    assert 'Keyweb AG' in privacy and 'Apache-Protokolle' in privacy
-    assert 'Rotation allein bestätigt keine Löschung' in privacy
+    assert 'legal-pending' not in privacy
+    assert 'Keyweb AG' in privacy and 'Zugriffsprotokolle' in privacy and 'zwölf Monaten' in privacy
+    assert 'Google Ireland Limited' in privacy and 'Teilnahmelisten' in privacy
     for path in (OUTPUT / 'assets').glob('*.js'):
         source = path.read_text(encoding='utf-8')
         for token in ['fetch(', 'localStorage', 'sessionStorage', 'document.cookie', 'XMLHttpRequest']:
             assert token not in source, path
-    print('PASS: all pages implemented, legal links everywhere, public contact/business data, six inquiry contexts, no embedded services or JS storage; operational privacy details remain marked.')
+    print('PASS: all pages implemented, legal links everywhere, public contact/business data, six inquiry contexts, no embedded services or JS storage; privacy policy without open placeholders.')
 
 
 if __name__ == '__main__':
