@@ -181,3 +181,21 @@ Prüfungen bestanden: 414 lokale Verweise, Navigation, Kunstfilter, Anfragen,
 Ausstellungsrollen/Credits, Workshoptermine/Anmeldewege und rechtliche Seitendaten.
 Browser- und Zielserverprüfung bleiben offen. VOR-VEROEFFENTLICHUNG.md sammelt die
 konkreten restlichen Arbeiten. Kein Deployment, Commit oder Push ausgeführt.
+
+## Ergänzung Serverauskunft – 1. Dezember 2026
+
+Nutzerin übermittelt: Hosting und E-Mail auf Keyweb, Server/Backups Deutschland,
+Apache-Logs mit Rotation innerhalb eines Jahres, Zugriff durch sie und ihren Mann,
+keine zusätzlichen Dienste. Provideranschrift anhand Keyweb-Impressum geprüft.
+Datenschutzentwurf ergänzt. Nicht als bestätigt übernommen: personenbezogene
+Datenfreiheit, tatsächliche maximale Log-Löschfrist oder bestehender AV-Vertrag.
+Offen bleiben Datenfelder, endgültige Löschung inkl. Backups, E-Mail-Löschpraxis
+und Vertragskette/AVV. Die früheren offenen Anbieterfragen sind dadurch teilweise
+beantwortet. Keine personenbezogene Datenfreiheit aus fehlendem Tracking ableiten.
+
+## Vorgemerkt: lokale Logstatistik
+
+Auf Nutzerwunsch wurde LOGSTATISTIK-VORLAGE.md als separate, nicht aktive Vorlage
+angelegt. Noch keine Einbindung in Datenschutzseite und keine Analytics-Aktivierung.
+Später auf ausdrücklichen Auftrag und nach Bestätigung von Datenfeldern, IP-Umgang,
+Werkzeug, Zugriff, Löschfristen und Rechtsgrundlage einarbeiten.

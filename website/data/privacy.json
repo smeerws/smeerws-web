@@ -13,6 +13,7 @@
       "Betrieb und Hosting der Website",
       [
         "Beim Abruf einer Website werden technisch notwendige Verbindungsdaten verarbeitet, damit Inhalte an Ihr Gerät ausgeliefert werden können. Dazu kann insbesondere Ihre IP-Adresse gehören. Grundlage für die technisch erforderliche Bereitstellung und Absicherung dieser Website ist Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse besteht an einem sicheren und funktionsfähigen Internetauftritt.",
+        "Für den Serverbetrieb wird Hosting der Keyweb AG, Neuwerkstraße 45/46, 99084 Erfurt, Deutschland, genutzt. Server und Backups befinden sich nach Auskunft der technischen Betreuung in Deutschland. Der Webserver führt Apache-Protokolle, die zyklisch rotiert werden. Zugriff auf die von uns verwalteten Protokolle haben die Verantwortliche und die mit der Serververwaltung betraute technische Betreuung. Zusätzliche CDN-, Statistik- oder externe Sicherheitsdienste werden nach dieser Auskunft nicht eingesetzt.",
         "[VOR VERÖFFENTLICHUNG ERGÄNZEN: Hostinganbieter mit Name und Anschrift; gegebenenfalls CDN und weitere technische Empfänger; tatsächlich verarbeitete Daten und Serverprotokolle, Zwecke, Speicherfristen, Verarbeitungsorte und gegebenenfalls Drittlandübermittlungen samt Rechtsgrundlage und Garantien. Auftragsverarbeitung klären.]"
       ]
     ],
@@ -34,6 +35,8 @@
       "Kontakt und Anfragen per E-Mail",
       [
         "Wenn Sie mir schreiben, verarbeite ich Ihre E-Mail-Adresse, den Inhalt Ihrer Nachricht sowie weitere von Ihnen mitgeteilte Angaben, etwa Ihren Namen, zur Bearbeitung und Beantwortung Ihrer Anfrage.",
+        "Das E-Mail-Postfach hello@smeerws.at wird auf einem bei Keyweb AG in Deutschland betriebenen Server verwaltet. Die technische Betreuung erfolgt durch die mit der Serververwaltung betraute Person.",
+        "Eingehende Nachrichten an hello@smeerws.at werden zusätzlich an ein kostenloses Gmail-Konto bei Google weitergeleitet und dort verarbeitet. Die Verarbeitung der E-Mails findet deshalb nicht ausschließlich auf dem Keyweb-Server statt.",
         "Bei Anfragen zu einem Kauf, einer Gruppenbuchung oder einer Zusammenarbeit ist die Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO, soweit die Verarbeitung für vorvertragliche Maßnahmen auf Ihre Anfrage erforderlich ist. Sonstige Anfragen werden auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO beantwortet; mein berechtigtes Interesse ist die sachgerechte Bearbeitung der an mich gerichteten Kommunikation.",
         "Kontaktlinks öffnen Ihr E-Mail-Programm. Für die geplante erste Website-Version ist kein serverseitiges Kontaktformular vorgesehen. Ihre Nachricht wird erst versandt, wenn Sie den Versand in Ihrem E-Mail-Programm auslösen.",
         "Anfragen werden nur so lange aufbewahrt, wie sie für die Bearbeitung und gegebenenfalls die weitere Geschäftsbeziehung erforderlich sind. Soweit gesetzliche Aufbewahrungspflichten bestehen, erfolgt die weitere Speicherung auf Grundlage von Art. 6 Abs. 1 lit. c DSGVO. Für die Geltendmachung oder Abwehr von Ansprüchen können erforderliche Unterlagen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO weiter aufbewahrt werden.",
@@ -63,6 +66,13 @@
       ]
     ],
     [
+      "Speicherung von Namenslisten in Google Drive",
+      [
+        "Namenslisten werden in Google Drive gespeichert.",
+        "[VOR VERÖFFENTLICHUNG ERGÄNZEN: Art und Zweck der Listen, betroffene Personengruppen, Rechtsgrundlage, Zugriffsberechtigungen, Löschfristen und Backups sowie Google-Vertragsgrundlage und etwaige Drittlandübermittlungen klären.]"
+      ]
+    ],
+    [
       "Beschwerderecht",
       [
         "Wenn Sie der Ansicht sind, dass die Verarbeitung Ihrer Daten gegen Datenschutzrecht verstößt, können Sie sich bei einer zuständigen Aufsichtsbehörde beschweren. In Österreich ist dies die Österreichische Datenschutzbehörde: https://www.dsb.gv.at/."
@@ -82,5 +92,14 @@
     "contact": "E-Mail-Links; kein serverseitiges Formular",
     "webfonts": "Lokal oder Systemschriften",
     "online_booking": "Noch nicht implementiert"
+  },
+  "operational_update": {
+    "date": "2026-12-01",
+    "source": "Von der Nutzerin übermittelte Auskunft ihrer technischen Betreuung",
+    "log_retention_reported": "Apache-Logs rotieren innerhalb eines Jahres; konkrete Löschfrist, Datenfelder und Backups noch nicht technisch bestätigt",
+    "avv": "Laut Auskunft derzeit nicht vorhanden; Vertrags- und Rollenverhältnisse mit Keyweb klären",
+    "provider_source": "https://keyweb.de/de/impressum",
+    "gmail": "Weiterleitung an kostenloses Gmail bestätigt. Vertragsgrundlagen, Empfänger und mögliche Drittlandverarbeitung vor Veröffentlichung klären.",
+    "drive": "Bezahlter Google-Drive-Speicher mit Namenslisten von Nutzerin bestätigt. Zweck, Personengruppen, Freigaben, Löschfristen, Kontotarif und vertragliche Grundlage noch offen."
   }
 }

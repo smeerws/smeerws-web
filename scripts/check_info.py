@@ -21,8 +21,9 @@ def check():
     assert 'workshops.html#termine' in pages['kontakt.html']
     assert 'susanne-meerwald-stadler.webp' in pages['ueber-mich.html']
     privacy = pages['datenschutz.html']
-    assert privacy.count('class="legal-pending"') == 3
-    assert 'Serverbetrieb' in privacy and 'E-Mail-Anbieter' in privacy
+    assert privacy.count('class="legal-pending"') == 4
+    assert 'Keyweb AG' in privacy and 'Apache-Protokolle' in privacy
+    assert 'Rotation allein bestätigt keine Löschung' in privacy
     for path in (OUTPUT / 'assets').glob('*.js'):
         source = path.read_text(encoding='utf-8')
         for token in ['fetch(', 'localStorage', 'sessionStorage', 'document.cookie', 'XMLHttpRequest']:

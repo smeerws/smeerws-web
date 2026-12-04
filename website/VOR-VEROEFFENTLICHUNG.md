@@ -35,3 +35,11 @@ Rechtsquellen für die redaktionelle Prüfung am 1. Dezember 2026:
 
 Unternehmensangaben stammen aus den von der Nutzerin bestätigten Dokumenten,
 nicht aus einer behaupteten aktuellen externen Registerprüfung.
+
+Aktualisierung zur Serverauskunft: Keyweb AG, Neuwerkstraße 45/46, 99084 Erfurt,
+Deutschland, ist als Hostinginfrastruktur und E-Mail-Serverstandort ergänzt.
+Server und Backups laut Auskunft Deutschland; Apache-Logs rotieren innerhalb
+eines Jahres. Die obigen Anbieterfragen sind damit teilweise erledigt. Offen:
+Log-Datenfelder und tatsächliche Löschung (Rotation ist keine Löschbestätigung),
+Backupfristen, E-Mail-Aufbewahrung sowie AVV/Vertragskette. Keine Aussage treffen,
+dass wegen fehlendem Tracking keine personenbezogenen Daten verarbeitet werden.

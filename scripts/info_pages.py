@@ -54,8 +54,10 @@ def privacy(source):
         for text in overrides.get(title, paragraphs):
             if text.startswith('['):
                 # Preserve actual operational unknowns, rather than inventing providers.
-                if title in ['Betrieb und Hosting der Website', 'Kontakt und Anfragen per E-Mail']:
-                    text = ('Vor Veröffentlichung zu ergänzen: Der Betrieb auf einem Server ist vorgesehen. Betreiber bzw. Hostinganbieter, Serverstandort, mögliche weitere technische Empfänger, Protokolldaten, Speicherfristen, Auftragsverarbeitung und etwaige Drittlandübermittlungen sind noch zu klären.' if title == 'Betrieb und Hosting der Website' else 'Vor Veröffentlichung zu ergänzen: E-Mail-Anbieter, Verarbeitungsorte, gegebenenfalls weitere Dienstleister und Drittlandübermittlungen sowie die konkrete Löschpraxis und Aufbewahrungsfristen für abgeschlossene Anfragen.')
+                if title == 'Speicherung von Namenslisten in Google Drive':
+                    content.append(f'<aside class="legal-pending">{e(text.strip("[]"))}</aside>')
+                elif title in ['Betrieb und Hosting der Website', 'Kontakt und Anfragen per E-Mail']:
+                    text = ('Vor Veröffentlichung zu klären: Welche personenbezogenen Daten enthalten die Apache-Protokolle? Wann werden sie tatsächlich gelöscht, auch in Backups? Genannt wurde eine Rotation innerhalb eines Jahres; Rotation allein bestätigt keine Löschung. Die Auftragsverarbeitung und Vertragskette mit Keyweb sowie mögliche weitere technische Empfänger sind noch zu prüfen.' if title == 'Betrieb und Hosting der Website' else 'Vor Veröffentlichung zu ergänzen: konkrete Löschpraxis und Aufbewahrungsfristen für abgeschlossene E-Mail-Anfragen und Backups. Vertrags- und Zugriffsverhältnisse der technischen Betreuung sowie etwaige weitere Empfänger oder Drittlandübermittlungen sind zu prüfen.')
                     content.append(f'<aside class="legal-pending">{e(text)}</aside>')
                 continue
             text = text.replace('Für die geplante erste Website-Version ist kein serverseitiges Kontaktformular vorgesehen.', 'Die Website verwendet kein serverseitiges Kontaktformular.')
