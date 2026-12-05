@@ -24,8 +24,8 @@ python scripts/check_info.py
 python scripts/check_redirects.py
 ```
 
-Die Ausgabe liegt in `dist/`. Diese Dateien sind generiert und werden nicht
-eingecheckt. Die Startseite lässt sich direkt als `dist/index.html` im Browser
+Die Ausgabe liegt in `dist/`. Diese Dateien sind generiert und werden in
+`master` nicht eingecheckt. Die Startseite lässt sich direkt als `dist/index.html` im Browser
 öffnen. Für eine lokale HTTP-Vorschau:
 
 ```powershell
@@ -33,6 +33,27 @@ python -m http.server 8766 --bind 127.0.0.1 --directory dist
 ```
 
 Dann `http://127.0.0.1:8766/` öffnen. Stoppen mit `Strg+C`.
+
+## Veröffentlichen
+
+Änderungen zuerst in `master` committen, dann:
+
+```powershell
+python scripts/veroeffentlichen.py
+```
+
+Der Befehl baut `dist/` sauber neu, führt alle Prüfungen oben aus und legt das
+Ergebnis als Commit „Live aus <master-Kennung>“ in den Branch `live`. Der Branch
+enthält nur den Ordner `dist/` und wird über den ignorierten Arbeitsordner
+`.live/` befüllt; im Hauptordner wird nie der Branch gewechselt. Vor dem Push
+fragt der Befehl nach (`--ohne-push` lässt ihn weg, `--push` fragt nicht).
+Bei Änderungen ohne Commit, einem anderen Branch als `master` oder einer
+fehlgeschlagenen Prüfung wird nichts veröffentlicht.
+
+Auf dem Server holt `website/server/deploy.sh` den Branch `live` und kopiert
+`dist/` per `rsync --delete` ins Webverzeichnis. Zurück auf einen alten Stand:
+in `.live/` mit `git revert` einen Gegen-Commit erzeugen und pushen, nicht die
+Geschichte umschreiben.
 
 ## Struktur
 

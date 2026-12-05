@@ -8,9 +8,12 @@ Die Datenschutzerklärung beschreibt den heutigen Betrieb ohne Platzhalter.
 ## Für den Start (Dezember 2026, bestehendes Keyweb-Hosting)
 
 - Alte Website auf dem Server sichern, bevor sie ersetzt wird.
-- Server holt das Repository von GitHub und baut: `python3 scripts/build_site.py`
-  (Python 3.10 oder neuer). Das Webverzeichnis der Domain zeigt **nur** auf `dist/`,
-  niemals auf das ganze Repository.
+- Lokal veröffentlichen: `python scripts/veroeffentlichen.py` (baut, prüft,
+  Commit in den Branch `live`, Push nach Rückfrage).
+- Server: im Webverzeichnis mit `ls -la` nachsehen, was dort liegt, dann
+  einmalig `git clone --branch live --single-branch …` und
+  `website/server/deploy.sh` mit den echten Ordnernamen anlegen und ausführen.
+  Es kopiert nur `dist/` per `rsync --delete`; auf dem Server ist kein Python nötig.
 - Apache muss `.htaccess` mit `AllowOverride FileInfo` (und `AuthConfig` für
   `Require`) erlauben, sonst greifen Weiterleitungen und 404-Seite nicht.
 - Nach dem Hochladen live prüfen: Startseite, eine alte Adresse (z. B.

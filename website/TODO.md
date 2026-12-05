@@ -16,16 +16,9 @@ Stand: 5. Dezember 2026. Nichts davon ist für den Start nötig.
 - Der Pfad zum Werkverzeichnis wird nicht fest im Code verdrahtet.
 - Projekte, Ausstellungen, Workshops, Impressum und Datenschutz bleiben JSON.
 
-## Veröffentlichen über einen Branch `live` (vorgeschlagen)
-
-- Lokal bauen und prüfen, dann den Inhalt von `dist/` in einen eigenen Branch
-  `live` (Ordner `dist/` darin) committen und pushen. `master` bleibt ohne
-  erzeugte Dateien.
-- Ein einziger Befehl erledigt Auslesen, Bauen, Prüfen, Commit nach `live` und
-  Push. Er verweigert die Veröffentlichung bei Änderungen ohne Commit und
-  schreibt die `master`-Kennung in die Commit-Nachricht („Live aus …“).
-- Server: `git clone --branch live --single-branch …`, Webverzeichnis zeigt auf
-  `dist/`, damit `.git` außerhalb liegt.
+Erledigt: Veröffentlichen über den Branch `live` (`scripts/veroeffentlichen.py`,
+`website/server/deploy.sh`). Kommt das Werkverzeichnis-Skript dazu, wird es der
+erste Schritt im Veröffentlichen-Befehl.
 
 ## Prüfungen
 
