@@ -67,4 +67,26 @@ def development(source):
         visual = figure(assets[photo], caption) if photo in assets else f'<figure>{image(works[photo])}<figcaption>{e(caption)}</figcaption></figure>'
         target = f'<a class="text-link" href="{href}">{link} ↗</a>' if href else '<p class="material-note">Eine Aufnahme der AR-Erweiterung wird hier noch ergänzt.</p>'
         articles.append(f'<article class="project-feature" id="{slug}"><div class="feature-grid"><div><p class="eyebrow">{e(kind)}</p><h2>{e(title)}</h2><p>{e(body)}</p><p class="role-description"><strong>Mein Beitrag:</strong> {e(role)}</p>{target}{inquiry("Ähnliches Projekt anfragen", "Projektanfrage: " + title)}</div>{visual}</div>{credits(source) if slug == "bergbau" else ""}</article>')
-    return f'<section class="page-intro"><p class="eyebrow">Entwicklung & interaktive Projekte</p><h1>Ideen entwickeln.<br>Erfahrungen gestalten.</h1><p>Ich entwickle Software und interaktive Anwendungen – mit AR, VR und physischen Elementen, passend zur jeweiligen Idee.</p>{inquiry("Projekt anfragen", "Projekt anfragen")}</section>{"".join(articles)}<section class="section-rule request-section"><div><h2>Ihre Projektidee</h2><p>Schreiben Sie mir zu Ihrem Vorhaben, der Zielgruppe und dem vorgesehenen Rahmen.</p></div>{inquiry("Projekt anfragen", "Projekt anfragen")}</section>{dialog()}'
+    occasions = [
+        ('Museen & Ausstellungen', 'Interaktive Stationen, die Besucherinnen und Besucher selbst in Bewegung setzen.', 'zeitleitung', '„Zeitleitung“ im Museum der Stadt Bad Ischl'),
+        ('Themen erlebbar machen', 'Installationen und VR-Erfahrungen, die ein Thema spürbar machen statt es nur zu erklären.', 'inside-mental-load', '„Inside Mental Load“, gezeigt in Bad Ischl, Venedig und Wien'),
+        ('Lernen & Vermittlung', 'Digitale Lernspiele und Anwendungen für Schulen, Stiftungen und Bildungsangebote.', 'bergbau', 'Lernspiel im Auftrag der Stiftung Forum Bergbau und Wasser'),
+        ('Veranstaltungen & Feste', 'Augmented-Reality-Erlebnisse, die Gäste mitnehmen und teilen können.', 'stickerpass', 'AR-Stickerpass für die Maker Faire Salzburg'),
+    ]
+    occasion_items = ''.join(f'<li><h3>{e(t)}</h3><p>{e(text)}</p><a class="text-link" href="#{anchor}">Beispiel: {e(example)} ↓</a></li>' for t, text, anchor, example in occasions)
+    steps = [
+        ('Erstgespräch', 'Wir sprechen über Anlass, Ort, Zielgruppe, Zeitraum und Rahmen. Unverbindlich, gern auch vor Ort.'),
+        ('Idee & Konzept', 'Ich entwickle eine Idee für Ihren Ort und beschreibe Umfang, Ablauf und Kosten in einem Angebot.'),
+        ('Entwicklung', 'Gestaltung, Technik und Inhalte entstehen in Abstimmung mit Ihnen. Zwischenstände sehen Sie früh.'),
+        ('Aufbau & Übergabe', 'Ich baue vor Ort auf, teste mit Ihnen und erkläre den Betrieb.'),
+        ('Betrieb', 'Auf Wunsch betreue ich die Installation während der Laufzeit und kümmere mich um den Abbau.'),
+    ]
+    step_items = ''.join(f'<li><h3>{e(t)}</h3><p>{e(text)}</p></li>' for t, text in steps)
+    intro = f'''<section class="page-intro"><p class="eyebrow">Für Gemeinden, Museen, Schulen und Unternehmen</p><h1>Ideen entwickeln.<br>Erfahrungen gestalten.</h1>
+    <p>Ich entwickle interaktive Installationen und digitale Anwendungen, die Menschen zum Mitmachen bringen: für Ausstellungen, Jubiläen, öffentliche Räume und Lernangebote. Kunst und Technik aus einer Hand, von der ersten Idee bis zum Aufbau vor Ort.</p>{inquiry("Projekt anfragen", "Projekt anfragen")}</section>
+    <section class="section-rule"><h2 class="section-heading">Wofür Sie mich anfragen können</h2><ul class="occasions">{occasion_items}</ul></section>
+    <section class="section-rule feature-grid"><div><h2 class="section-heading">Was ich mitbringe</h2></div><div><p>Ich bin Künstlerin und Diplomingenieurin mit Hintergrund in Robotik und User Experience. Ich male, baue Objekte und programmiere: mit Mechanik, Sensorik, Echtzeit-Anwendungen in Unity sowie Augmented und Virtual Reality.</p><p>So entstehen Arbeiten, bei denen Material, Raum und digitale Ebene zusammenspielen. Bei größeren Projekten koordiniere ich alle Beteiligten, von der fachlichen Leitung bis zu Grafik und Sound.</p></div></section>
+    <section class="section-rule"><h2 class="section-heading">So läuft ein Projekt ab</h2><ol class="process-steps">{step_items}</ol></section>
+    <section class="section-rule"><p class="eyebrow">Umgesetzte Projekte</p><h2 class="section-heading">Beispiele</h2></section>'''
+    outro = f'<section class="section-rule request-section"><div><h2>Ihr Ort, Ihre Idee</h2><p>Für eine erste Anfrage helfen mir: Anlass, Ort, Zielgruppe, gewünschter Zeitraum und ein ungefährer Rahmen. Es muss noch nichts fertig geplant sein. Telefonische Gespräche gern nach Terminvereinbarung.</p></div>{inquiry("Projekt anfragen", "Projekt anfragen")}</section>'
+    return f'{intro}{"".join(articles)}{outro}{dialog()}'

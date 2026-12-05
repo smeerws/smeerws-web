@@ -20,6 +20,9 @@ def check():
     assert 'Einstiegsvideo zur Eröffnung mit Werken der Künstlerin und eigener VR-Interpretation' in exhibition
     assert exhibition.count('class="exhibition-row"') == 9
     assert development.count('class="project-feature"') == 5
+    assert 'Für Gemeinden, Museen, Schulen und Unternehmen' in development
+    assert 'class="occasions"' in development and 'class="process-steps"' in development
+    assert development.count('Beispiel: ') == 4 and 'Ihr Ort, Ihre Idee' in development
     for name in ['Prof. Dr. Sylke Hilberg', 'DI Susanne Meerwald-Stadler', 'Gemma Palacio', 'DI Dr. Christiane Moser', 'Johann Steiner', 'Philipp Preuss', 'MA Wilfried Gruber']:
         assert name in development
     assert 'Konzeption und Umsetzung mit Artivive und KI-Tools.' in development

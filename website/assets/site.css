@@ -204,6 +204,19 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px
 .request-section h2 { font-size: clamp(30px, 3vw, 43px); }
 .request-section p { margin-top: 25px; max-width: 750px; }
 .request-section > a { white-space: nowrap; flex-shrink: 0; }
+.section-heading { margin: 0 0 40px; font-size: clamp(30px, 3vw, 43px); }
+.feature-grid .section-heading { margin: 0; }
+.occasions, .process-steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 45px clamp(30px, 4vw, 60px); }
+.occasions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.occasions h3, .process-steps h3 { font-size: 22px; line-height: 1.3; margin: 0 0 10px; }
+.occasions p, .process-steps p { margin: 0; }
+.occasions .text-link { margin-top: 8px; font-size: 16px; }
+.process-steps { grid-template-columns: repeat(5, minmax(0, 1fr)); counter-reset: step; }
+.process-steps li { counter-increment: step; border-top: 2px solid var(--ink); padding-top: 18px; }
+.process-steps li::before { content: counter(step, decimal-leading-zero); display: block; color: var(--muted); font-size: 13px; letter-spacing: .05em; margin-bottom: 8px; }
+.process-steps p { font-size: 16px; }
+@media (max-width: 1150px) { .process-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .occasions, .process-steps { grid-template-columns: minmax(0, 1fr); gap: 35px; } .section-heading { margin-bottom: 30px; } }
 @media (max-width: 760px) {
  .page-intro { padding-block: 35px; }
  .page-intro > p:not(.eyebrow) { font-size: 19px; }
