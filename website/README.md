@@ -44,9 +44,9 @@ Dann `http://127.0.0.1:8766/` öffnen. Stoppen mit `Strg+C`.
 - `../scripts/build_site.py`: Build, Seitenmetadaten und Vorschauseiten
 - `../scripts/check_site.py`: lokale Links, Sprungziele, Bilder und HTML-Grundstruktur
 
-Alle 14 Seiten sind lokal umgesetzt. Datenschutz bleibt ein gekennzeichneter
-Entwurf mit offenen Betriebsangaben. Die Veröffentlichungsvorbereitung steht in
-`VOR-VEROEFFENTLICHUNG.md`.
+Alle 15 Seiten sind lokal umgesetzt, die Datenschutzerklärung ist ohne
+Platzhalter. Die Veröffentlichungsvorbereitung steht in
+`VOR-VEROEFFENTLICHUNG.md`, Vorhaben für später in `TODO.md`.
 Es wurden keine Inhalte der bisherigen Website überschrieben, keine Daten aus
 dem internen Werkverzeichnis ungeprüft veröffentlicht und keine Hosting-Einstellungen geändert.
 
