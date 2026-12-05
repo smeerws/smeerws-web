@@ -1,0 +1,25 @@
+# Apache-Einstellungen für smeerws.at (wird beim Build nach dist/.htaccess kopiert).
+# Voraussetzung: AllowOverride erlaubt FileInfo für dieses Verzeichnis.
+
+ErrorDocument 404 /404.html
+
+# Weiterleitungen der alten Pelican-Website (bis 2018) auf die neuen Seiten.
+# Reihenfolge ist wichtig: die erste passende Regel gewinnt.
+<IfModule mod_alias.c>
+  RedirectMatch 301 ^/(en/)?pages/about\.html$ /ueber-mich.html
+  RedirectMatch 301 ^/(en/)?category/(acryl-malerei|acrylic-painting)[0-9]*\.html$ /kunst.html
+  RedirectMatch 301 ^/(en/)?category/vr-[a-z-]+\.html$ /entwicklung.html
+  RedirectMatch 301 ^/(en/)?(vrtools|fiftymodels)\.html$ /entwicklung.html
+  RedirectMatch 301 ^/(en/)?tag/tilt-brush\.html$ /entwicklung.html
+  RedirectMatch 301 ^/(en/)?[a-z]+(-[a-z]+)*-20[0-9][0-9]\.html$ /kunst.html
+  RedirectMatch 301 ^/(en/)?index[0-9]+\.html$ /
+  RedirectMatch 301 ^/(en/)?(archives|categories|tags|authors)\.html$ /
+  RedirectMatch 301 ^/(en/)?(category|tag|pages|author|feeds)/ /
+  RedirectMatch 301 ^/(en/)?(bc2018|dirndlorange|dirndlgray)\.html$ /
+  RedirectMatch 301 ^/en(/.*)?$ /
+</IfModule>
+
+# Interne Dateien nie ausliefern, falls sie doch im Webverzeichnis landen.
+<FilesMatch "^\.(git|ht)|\.(md|py|json|cjs)$">
+  Require all denied
+</FilesMatch>
