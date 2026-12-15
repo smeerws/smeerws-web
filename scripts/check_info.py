@@ -22,7 +22,7 @@ def check():
         assert value in imprint
     assert pages['kontakt.html'].count('data-subject=') == 6
     assert 'workshops.html#termine' in pages['kontakt.html']
-    assert 'susanne-meerwald-stadler.webp' in pages['ueber-mich.html']
+    assert 'susanne-portraet-holzmann.webp' in pages['ueber-mich.html']
     privacy = pages['datenschutz.html']
     assert 'legal-pending' not in privacy
     assert 'Keyweb AG' in privacy and 'Zugriffsprotokolle' in privacy and 'zwölf Monaten' in privacy

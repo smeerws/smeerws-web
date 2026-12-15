@@ -62,7 +62,7 @@ def check():
                 assert ref.fragment in docs[target.name].ids, f"Broken anchor: {name} -> {url}"
             checked += 1
     home = docs["index.html"]
-    assert len(home.images) == 7, "Expected logo, five artworks and footer logo"
+    assert len(home.images) == 8, "Expected logo, five artworks, portrait and footer logo"
     assert {"vorstoss.html", "sehe-dich.html", "zeitleitung.html", "was-man-nicht-sieht.html", "stiller-beobachter.html"}.issubset({url for url, _ in home.links})
     js = (OUTPUT / "assets/site.js").read_text(encoding="utf-8")
     assert not any(token in js for token in ["fetch(", "localStorage", "document.cookie", "XMLHttpRequest"])
