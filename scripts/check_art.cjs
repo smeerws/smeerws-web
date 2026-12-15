@@ -14,8 +14,8 @@ assert.equal(new Set(selectWorks(works, 'all', 'newest').map(w => w.slug)).size,
 assert.deepEqual(selectWorks(works, 'archiv', 'newest').map(w => w.slug).sort(),
   data.filter(w => ['verkauft', 'transformiert'].includes(w.status)).map(w => w.slug).sort());
 assert(!selectWorks(works, 'archiv', 'newest').some(w => w.status === 'verfuegbar'));
-assert.equal(selectWorks(works, 'all', 'oldest')[0].year, 2024);
-assert.equal(selectWorks(works, 'all', 'newest')[0].year, 2026);
+assert.equal(selectWorks(works, 'all', 'oldest')[0].year, Math.min(...data.map(w => w.year)));
+assert.equal(selectWorks(works, 'all', 'newest')[0].year, Math.max(...data.map(w => w.year)));
 assert.equal(selectWorks(works, 'missing', 'newest').length, 0);
 assert.equal(selectWorks([{ title: 'Transformation', year: 2020, categories: ['archiv'] }], 'archiv', 'oldest').length, 1);
 const url = new URL(mailUrl('Werk anfragen: Sehe dich & mehr', ' Müller ', 'Hallo,\nFrage zu Größe & Preis?'));
