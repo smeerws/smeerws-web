@@ -74,7 +74,7 @@ def build() -> None:
     (OUTPUT / 'kunst.html').write_text(layout('kunst.html', 'Kunst', 'Ausgewählte Malerei, Objekte, Installationen und digitale Erweiterungen von DI Susanne Meerwald-Stadler.', gallery(works)), encoding='utf-8')
     for work in works:
         filename = work['slug'] + '.html'
-        (OUTPUT / filename).write_text(layout(filename, work['title'], f'{work["title"]} · {work["year"]} · {work["medium"]}. Kunst von DI Susanne Meerwald-Stadler.', detail(work)), encoding='utf-8')
+        (OUTPUT / filename).write_text(layout(filename, work['title'], f'{work["title"]} · {work["year"]} · {work["medium"]}. Kunst von DI Susanne Meerwald-Stadler.', detail(work, {w['slug']: w['title'] for w in works})), encoding='utf-8')
     for filename, title, content in [
         ('ueber-mich.html', 'DI Susanne Meerwald-Stadler', about()),
         ('kontakt.html', 'Kontakt', contact()),
