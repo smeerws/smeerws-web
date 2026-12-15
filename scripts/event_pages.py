@@ -74,6 +74,19 @@ def development(source):
         ('Veranstaltungen & Feste', 'Augmented-Reality-Erlebnisse, die Gäste mitnehmen und teilen können.', 'stickerpass', 'AR-Stickerpass für die Maker Faire Salzburg'),
     ]
     occasion_items = ''.join(f'<li><h3>{e(t)}</h3><p>{e(text)}</p><a class="text-link" href="#{anchor}">Beispiel: {e(example)} ↓</a></li>' for t, text, anchor, example in occasions)
+    previews = [
+        ('bergbau', 'Im Auftrag der Stiftung Forum Bergbau und Wasser', '… nach dem Kohlebergbau',
+         'Jugendliche ab 15 Jahren sollen Kohleabbau, Grubenwasser und Ewigkeitsaufgaben verstehen.',
+         'Ein Browserspiel in drei Kapiteln zu je 45 Minuten, mit begleitendem Grubenbuch.',
+         'Konzeption, Organisation aller Beteiligten, Programmierung und 3D-/VR-Gestaltung.',
+         f'<img src="{assets["enya"]["src"]}" width="{assets["enya"]["width"]}" height="{assets["enya"]["height"]}" alt="Spielfigur Enya aus dem Lernspiel" loading="lazy">'),
+        ('zeitleitung', 'Interaktive Installation / 2026', 'Zeitleitung',
+         'Soleleitung und Osaka-Paravent: zwei Bildräume aus der Zeit um 1600, körperlich erfahrbar gemacht.',
+         'Karton, Kurbel, Sensorik und digitale Landschaft greifen ineinander: Wer kurbelt, bewegt den Kartonbaum und beschleunigt Licht, Wetter und Jahreszeiten.',
+         'Konzeption und Umsetzung mit Mechanik, Sensorik und Echtzeitanwendung in Unity.',
+         f'<img src="assets/images/zeitleitung-640.webp" width="{works["zeitleitung"]["width"]}" height="{works["zeitleitung"]["height"]}" alt="{e(works['zeitleitung']['alt'], quote=True)}" loading="lazy">'),
+    ]
+    preview_items = ''.join(f'<li class="reference-preview"><div class="reference-image">{img}</div><div><p class="eyebrow">{e(client)}</p><h3>{e(title)}</h3><dl><dt>Kontext</dt><dd>{e(context)}</dd><dt>Ergebnis</dt><dd>{e(result)}</dd><dt>Mein Beitrag</dt><dd>{e(role)}</dd></dl><a class="text-link" href="#{anchor}">Mehr zum Projekt ↓</a></div></li>' for anchor, client, title, context, result, role, img in previews)
     steps = [
         ('Erstgespräch', 'Wir sprechen über Anlass, Ort, Zielgruppe, Zeitraum und Rahmen. Unverbindlich, gern auch vor Ort.'),
         ('Idee & Konzept', 'Ich entwickle eine Idee für Ihren Ort und beschreibe Umfang, Ablauf und Kosten in einem Angebot.'),
@@ -85,6 +98,7 @@ def development(source):
     intro = f'''<section class="page-intro"><p class="eyebrow">Für Gemeinden, Museen, Schulen und Unternehmen</p><h1>Ideen entwickeln.<br>Erfahrungen gestalten.</h1>
     <p>Ich entwickle interaktive Installationen und digitale Anwendungen, die Menschen zum Mitmachen bringen: für Ausstellungen, Jubiläen, öffentliche Räume und Lernangebote. Kunst und Technik aus einer Hand, von der ersten Idee bis zum Aufbau vor Ort.</p>{inquiry("Projekt anfragen", "Projekt anfragen")}</section>
     <section class="section-rule"><h2 class="section-heading">Wofür Sie mich anfragen können</h2><ul class="occasions">{occasion_items}</ul></section>
+    <section class="section-rule"><p class="eyebrow">Referenzen</p><h2 class="section-heading">Zwei Projekte im Überblick</h2><ul class="reference-previews">{preview_items}</ul></section>
     <section class="section-rule feature-grid"><div><h2 class="section-heading">Was ich mitbringe</h2></div><div><p>Ich bin Künstlerin und Diplomingenieurin mit Hintergrund in Robotik und User Experience. Ich male, baue Objekte und programmiere: mit Mechanik, Sensorik, Echtzeit-Anwendungen in Unity sowie Augmented und Virtual Reality.</p><p>So entstehen Arbeiten, bei denen Material, Raum und digitale Ebene zusammenspielen. Bei größeren Projekten koordiniere ich alle Beteiligten, von der fachlichen Leitung bis zu Grafik und Sound.</p></div></section>
     <section class="section-rule"><h2 class="section-heading">So läuft ein Projekt ab</h2><ol class="process-steps">{step_items}</ol></section>
     <section class="section-rule"><p class="eyebrow">Umgesetzte Projekte</p><h2 class="section-heading">Beispiele</h2></section>'''
