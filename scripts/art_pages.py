@@ -53,11 +53,12 @@ def detail(w):
     price = '<p class="work-price">1.050 €</p>' if w['price'] else ''
     dimensions = f'<dt>Maße (B × H × T)</dt><dd>{e(w["dimensions"])}</dd>' if w['dimensions'] and w['dimensions'].count('×') == 2 else (f'<dt>Maße (B × H)</dt><dd>{e(w["dimensions"])}</dd>' if w['dimensions'] else '')
     extension = f'<section class="extension-note"><h2>Digitale Erweiterung</h2><p>{e(w["extension"])}</p></section>' if w['extension'] else ''
+    story = '<section class="extension-note work-story"><h2>Zum Werk</h2>' + ''.join(f'<p>{e(t)}</p>' for t in w['story']) + '</section>' if w.get('story') else ''
     handover = '<p class="material-note">Persönliche Übergabe nach Vereinbarung im Raum Salzburg.</p>' if w['status'] == 'verfuegbar' else ''
     return f'''<article class="work-detail"><a class="text-link" href="kunst.html">← Alle Arbeiten</a>
     <div class="work-detail-grid"><figure>{image(w, False)}</figure><div class="work-information"><p class="eyebrow">{w['year']} / {e(' · '.join(LABELS[c] for c in w['categories']))}</p>
     <h1>{e(w['title'])}</h1><p>{e(w['text'])}</p><dl><dt>Technik</dt><dd>{e(w['medium'])}</dd>{dimensions}<dt>Künstlerin</dt><dd>DI Susanne Meerwald-Stadler</dd></dl>
-    {status(w)}{price}<a class="inquiry-link text-link" href="{e(mailto, quote=True)}" data-subject="{e(subject, quote=True)}">{label} ↗</a>{handover}</div></div>{extension}</article>
+    {status(w)}{price}<a class="inquiry-link text-link" href="{e(mailto, quote=True)}" data-subject="{e(subject, quote=True)}">{label} ↗</a>{handover}</div></div>{story}{extension}</article>
     <dialog id="work-inquiry" aria-labelledby="inquiry-heading"><form method="dialog" class="dialog-close-form"><button aria-label="Anfrage schließen">Schließen ×</button></form>
     <h2 id="inquiry-heading">{label}: {e(w['title'])}</h2><p>Ihre unverbindliche Anfrage wird in Ihrem E-Mail-Programm vorbereitet. Hier werden keine Angaben versendet oder gespeichert.</p>
     <form id="inquiry-form"><label for="inquiry-name">Ihr Name</label><input id="inquiry-name" name="name" autocomplete="name" maxlength="150">
