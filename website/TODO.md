@@ -13,6 +13,16 @@ Stand: 5. Dezember 2026. Nichts davon ist für den Start nötig.
   Website-Repository: welche Werke online sind, ob der Preis gezeigt wird,
   Alt-Text, Kategorien, Reihenfolge. Interne Preise gelangen nie automatisch
   auf die Website.
+- Format laut `Template-Artwork/README.md` (Stand 15. Dezember 2026): Werte im Feld,
+  Auswahl als Kommentar. Kategorien Malerei/Objekt/Installation/Digital
+  (Objekt und Installation → Filter „Objekte & Installationen“), Status mit
+  `in Transformation` (Darstellung auf der Website noch klären) und `transformiert` und `Aufgegangen in` (als Link auf das neue Werk) und `Hervorgegangen aus` (Link zurück, z. B. abgepumpt ← oton), Erweiterungen
+  als Liste, Blöcke `Ausstellungen` („Gezeigt in“ auf der Werkseite) und
+  `Weitere Bilder` mit `|`-getrennten Feldern. Ältere READMEs nutzen noch das
+  Fettmarkierungs-Format: melden, nicht raten.
+- Story: Die Werkseite zeigt „Zum Werk“ aus dem Feld `story` in `artworks.json`.
+  Derzeit von Hand kopiert (erster Abschnitt von `text/story.md`); das Skript
+  übernimmt das künftig.
 - Der Pfad zum Werkverzeichnis wird nicht fest im Code verdrahtet.
 - Projekte, Ausstellungen, Workshops, Impressum und Datenschutz bleiben JSON.
 

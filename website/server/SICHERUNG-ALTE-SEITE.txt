@@ -1,0 +1,98 @@
+SICHERUNG DER ALTEN WEBSITE smeerws.at
+======================================
+
+Stand: 6. Dezember 2026
+Server: km31031-25, Benutzer sstadler
+Webverzeichnis: /var/www-smeerws.at  (alte Pelican-Seite von 2018/2019)
+Archiv:         ~/smeerws-alt-2026-12-05.tar.gz  (~ = Home-Ordner, also /home/sstadler)
+
+Warum: Das neue Deploy-Skript (deploy.sh) kopiert mit "rsync --delete".
+Dabei wird im Webverzeichnis alles gelöscht, was nicht zur neuen Seite gehört.
+Die Sicherung liegt außerhalb des Webverzeichnisses und ist davon nicht betroffen.
+
+
+1. SICHERN (auf dem Server)
+---------------------------
+
+    tar -czf ~/smeerws-alt-2026-12-05.tar.gz -C /var www-smeerws.at
+
+Was die Teile bedeuten:
+    tar             packt viele Dateien und Ordner in eine einzige Archivdatei (wie ZIP)
+    -c  (create)    neues Archiv erstellen
+    -z  (gzip)      Archiv komprimieren, daher die Endung .tar.gz
+    -f  (file)      der nächste Name ist die Archivdatei
+    ~/smeerws-alt-2026-12-05.tar.gz
+                    die Archivdatei im Home-Ordner
+    -C /var         vorher in den Ordner /var wechseln
+    www-smeerws.at  dieser Ordner wird eingepackt, mit allen Unterordnern
+                    und versteckten Dateien
+
+Durch "-C /var" steht im Archiv nur "www-smeerws.at/..." statt "/var/www-smeerws.at/...".
+Beim Zurückspielen landet dadurch alles wieder am alten Platz.
+Das Original wird beim Packen nicht verändert.
+
+
+2. PRÜFEN (auf dem Server)
+--------------------------
+
+    ls -lh ~/smeerws-alt-2026-12-05.tar.gz
+        zeigt Größe und Datum des Archivs (sollte einige MB sein)
+
+    tar -tzf ~/smeerws-alt-2026-12-05.tar.gz | wc -l
+        zählt die Einträge im Archiv
+        -t (list) = nur anzeigen, nichts auspacken
+        | wc -l   = Zeilen zählen
+
+    tar -tzf ~/smeerws-alt-2026-12-05.tar.gz | head
+        zeigt die ersten zehn Einträge; sie beginnen mit "www-smeerws.at/"
+
+
+3. KOPIE AUF DEN EIGENEN RECHNER (PowerShell am PC)
+---------------------------------------------------
+
+Falls der Server im Jänner 2027 neu aufgesetzt wird, wäre die Sicherung dort
+sonst mit weg. SERVERADRESSE = die Adresse, die du sonst für SSH benutzt.
+
+    scp sstadler@SERVERADRESSE:~/smeerws-alt-2026-12-05.tar.gz $HOME\Documents\
+
+    scp             kopiert Dateien über SSH
+    sstadler@...:~/...   Quelle: Datei im Home-Ordner auf dem Server
+    $HOME\Documents\     Ziel: dein Dokumente-Ordner
+
+Öffnen lässt sich die Datei unter Windows z. B. mit 7-Zip.
+
+
+4. ZURÜCKSPIELEN (nur falls nötig, auf dem Server)
+--------------------------------------------------
+
+    tar -xzf ~/smeerws-alt-2026-12-05.tar.gz -C /var
+
+    -x  (extract)   Archiv auspacken
+    -z              komprimiertes Archiv lesen
+    -f              Archivdatei
+    -C /var         nach /var auspacken, also wieder nach /var/www-smeerws.at
+
+Achtung: Das überschreibt gleichnamige Dateien, löscht aber keine neuen.
+Für einen sauberen alten Stand vorher den Inhalt des Webverzeichnisses leeren:
+
+    rm -rf /var/www-smeerws.at/*  /var/www-smeerws.at/.htaccess
+    tar -xzf ~/smeerws-alt-2026-12-05.tar.gz -C /var
+
+Den rm-Befehl genau so abtippen und vorher zweimal lesen: rm -rf löscht ohne Rückfrage.
+
+
+CHECKLISTE
+----------
+
+[ ] 1. Sicherung erstellt
+[ ] 2. Sicherung geprüft (Größe, Einträge)
+[ ] 3. Kopie auf dem eigenen Rechner
+[ ]    Entscheiden: wird der Ordner "deutschvilla19" noch gebraucht?
+       Wenn ja: in deploy.sh  --exclude "deutschvilla19"  ergänzen,
+       sonst löscht der erste Deploy ihn.
+[ ]    Erst danach: neues Deploy (deploy.sh) zum ersten Mal ausführen.
+
+Hinweis: Im alten Webverzeichnis gibt es weder .htaccess noch .well-known.
+Ob der Server .htaccess beachtet, zeigt sich nach dem ersten Deploy:
+https://smeerws.at/pages/about.html muss auf /ueber-mich.html weiterleiten.
+Falls nicht, bei Keyweb "AllowOverride" aktivieren lassen.
