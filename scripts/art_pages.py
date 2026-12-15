@@ -58,7 +58,7 @@ def detail(w):
     story_list = w.get('story') or []
     lead = story_list[0] if story_list else w['text']
     story = '<section class="extension-note work-story"><h2>Zum Werk</h2>' + ''.join(f'<p>{e(t)}</p>' for t in story_list[1:]) + '</section>' if len(story_list) > 1 else ''
-    handover = '<p class="material-note">Persönliche Übergabe nach Vereinbarung im Raum Salzburg.</p>' if w['status'] == 'verfuegbar' else ''
+    handover = '<p class="material-note">Persönliche Übergabe nach Vereinbarung im Raum Salzburg und im Salzkammergut.</p>' if w['status'] == 'verfuegbar' else ''
     return f'''<article class="work-detail"><a class="text-link" href="kunst.html">← Alle Arbeiten</a>
     <div class="work-detail-grid"><figure>{image(w, False)}</figure><div class="work-information"><p class="eyebrow">{w['year']} / {e(' · '.join(LABELS[c] for c in w['categories']))}</p>
     <h1>{e(w['title'])}</h1><p>{e(lead)}</p><dl><dt>Technik</dt><dd>{e(w['medium'])}</dd>{dimensions}<dt>Künstlerin</dt><dd>DI Susanne Meerwald-Stadler</dd></dl>

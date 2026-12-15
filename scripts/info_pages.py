@@ -13,7 +13,7 @@ def about():
 
 def contact():
     rows = [
-        ('Ein Werk anfragen', 'Bitte nennen Sie den Werktitel und Ihre Fragen. Bei Interesse klären wir die persönliche Übergabe im Raum Salzburg.', 'Werk anfragen', 'Werkanfrage'),
+        ('Ein Werk anfragen', 'Bitte nennen Sie den Werktitel und Ihre Fragen. Bei Interesse klären wir die persönliche Übergabe im Raum Salzburg und im Salzkammergut.', 'Werk anfragen', 'Werkanfrage'),
         ('Eine Ausstellung planen', 'Schreiben Sie mir zu Ort, Zeitraum und Ihrem Ausstellungsvorhaben.', 'Ausstellung anfragen', 'Ausstellung anfragen'),
         ('Einen Workshop buchen', 'Für Einrichtungen und Gruppen: Thema, Zielgruppe, Gruppengröße, Wunschort und Termin helfen mir bei Ihrem Angebot.', 'Gruppenangebot anfragen', 'Workshop für eine Gruppe'),
         ('Ein Projekt anfragen', 'Sie planen Software, eine AR- oder VR-Anwendung oder eine interaktive Installation? Beschreiben Sie Ihre Idee, den Einsatzort und den zeitlichen Rahmen.', 'Projekt anfragen', 'Projekt anfragen')]
