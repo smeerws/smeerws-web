@@ -11,7 +11,9 @@ for (const category of ['malerei', 'digital']) {
   assert(selectWorks(works, category, 'newest').some(w => w.slug === 'sehe-dich'));
 }
 assert.equal(new Set(selectWorks(works, 'all', 'newest').map(w => w.slug)).size, works.length);
-assert.deepEqual(selectWorks(works, 'archiv', 'newest').map(w => w.slug), ['stiller-beobachter']);
+assert.deepEqual(selectWorks(works, 'archiv', 'newest').map(w => w.slug).sort(),
+  data.filter(w => ['verkauft', 'transformiert'].includes(w.status)).map(w => w.slug).sort());
+assert(!selectWorks(works, 'archiv', 'newest').some(w => w.status === 'verfuegbar'));
 assert.equal(selectWorks(works, 'all', 'oldest')[0].year, 2024);
 assert.equal(selectWorks(works, 'all', 'newest')[0].year, 2026);
 assert.equal(selectWorks(works, 'missing', 'newest').length, 0);
