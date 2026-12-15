@@ -147,6 +147,7 @@ select { font-size: 16px; max-width: 100%; }
 .work-status { display: inline-block; margin-top: 18px; border: 1px solid var(--ink); padding: 4px 10px; font-size: 14px; }
 .work-detail { padding-block: 35px 90px; }
 .work-detail-grid { margin-top: 30px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(35px, 6vw, 85px); align-items: start; }
+.work-detail-grid figure > img { width: auto; max-width: 100%; max-height: 85vh; margin-inline: auto; }
 .work-interaction { margin-top: 16px; max-width: 36em; font-size: 16px; line-height: 1.55; }
 .work-information { min-width: 0; }
 .work-information h1 { font-size: clamp(36px, 4.2vw, 64px); overflow-wrap: anywhere; margin-block: 18px 30px; }
