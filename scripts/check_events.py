@@ -17,7 +17,7 @@ def check():
     assert '20260620_154419' not in exhibition  # removed catalogue-screen photo
     assert exhibition.count('Organisation gemeinsam mit Inside-Salzkammergut') == 2
     assert 'Einzelausstellung: DI Susanne Meerwald-Stadler' in exhibition
-    assert 'Einstiegsvideo zur Eröffnung mit Werken der Künstlerin und eigener VR-Interpretation' in exhibition
+    assert 'Einstiegsvideo zur Eröffnung mit Werken der Künstlerin Roswitha Elisabeth Wieder und eigener VR-Interpretation' in exhibition
     assert exhibition.count('class="exhibition-row"') == 9
     assert development.count('class="project-feature"') == 5
     assert 'Für Gemeinden, Museen, Schulen und Unternehmen' in development

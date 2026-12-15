@@ -23,6 +23,8 @@ Stand: 5. Dezember 2026. Nichts davon ist für den Start nötig.
 - Story: Die Werkseite zeigt „Zum Werk“ aus dem Feld `story` in `artworks.json`.
   Derzeit von Hand kopiert (erster Abschnitt von `text/story.md`); das Skript
   übernimmt das künftig.
+- Bilder: Das Skript erzeugt die Website-Bilder (640/1200/1800 px, WebP) aus dem
+  Hauptbild im Werkverzeichnis. Derzeit von Hand (zuletzt Vorstoß nach dem Zuschnitt).
 - Der Pfad zum Werkverzeichnis wird nicht fest im Code verdrahtet.
 - Projekte, Ausstellungen, Workshops, Impressum und Datenschutz bleiben JSON.
 

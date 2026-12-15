@@ -1,4 +1,6 @@
 """Build the website into dist/ using only the Python standard library."""
+import hashlib
+import re
 from html import escape
 from pathlib import Path
 from shutil import copy2, copytree
@@ -41,6 +43,22 @@ def layout(filename: str, title: str, description: str, content: str) -> str:
     )
 
 
+def add_versions() -> None:
+    """Versionsnummer an Bild-, CSS- und JS-Adressen, damit Browser geänderte Dateien neu laden."""
+    cache = {}
+
+    def version(match):
+        path = match.group(1)
+        if path not in cache:
+            file = OUTPUT / path
+            cache[path] = hashlib.sha256(file.read_bytes()).hexdigest()[:8] if file.is_file() else None
+        return f'{path}?v={cache[path]}' if cache[path] else path
+
+    for page in OUTPUT.glob('*.html'):
+        html = page.read_text(encoding='utf-8')
+        page.write_text(re.sub(r'(assets/[\w./-]+\.(?:webp|png|jpe?g|svg|css|js))(?![\w?])', version, html), encoding='utf-8')
+
+
 def build() -> None:
     OUTPUT.mkdir(exist_ok=True)
     copytree(SOURCE / "assets", OUTPUT / "assets", dirs_exist_ok=True)
@@ -67,6 +85,7 @@ def build() -> None:
     not_found = layout('404.html', 'Seite nicht gefunden', 'Diese Seite gibt es auf smeerws.at nicht (mehr).', NOT_FOUND)
     # Die Fehlerseite wird unter beliebigen Adressen ausgeliefert, daher absolute Basis.
     (OUTPUT / '404.html').write_text(not_found.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n  <base href="/">\n  <meta name="robots" content="noindex">', 1), encoding='utf-8')
+    add_versions()
     copy2(SOURCE / 'server' / '.htaccess', OUTPUT / '.htaccess')
     pages = sorted(p.name for p in OUTPUT.glob('*.html') if p.name != '404.html')
     urls = ''.join(f'  <url><loc>{SITE_URL}/{"" if p == "index.html" else p}</loc></url>\n' for p in pages)
