@@ -9,3 +9,7 @@ output
 /dist/
 /druck/
 /.live/
+
+# Server-Notizen nur lokal (Repo ist öffentlich)
+website/server/ERSTER-DEPLOY.txt
+website/server/DEPLOY-PROTOKOLL-*.txt
